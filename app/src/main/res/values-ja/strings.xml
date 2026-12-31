@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Material Gallery</string>
+    <!-- App chrome and navigation. -->
+    <string name="tab_photos">写真</string>
+    <string name="tab_albums">アルバム</string>
+    <string name="tab_favorites">お気に入り</string>
+    <string name="tab_settings">設定</string>
+    <string name="nav_back">戻る</string>
+    <string name="action_retry">再試行</string>
+    <string name="action_close">閉じる</string>
+    <!-- Photo access permission. -->
+    <string name="permission_title">写真へのアクセスが必要です</string>
+    <string name="permission_body">Material Gallery がこのデバイスの写真を表示するには閲覧アクセスが必要です。オフラインで動作し、写真を変更、アップロード、削除することはありません。</string>
+    <string name="permission_allow">アクセスを許可</string>
+    <string name="permission_open_settings">設定を開く</string>
+    <string name="permission_privacy_note">写真はこのデバイスに保存されたままです。どこにも送信されません。</string>
+    <string name="permission_partial_banner">選択した写真のみを表示しています。</string>
+    <string name="permission_manage">選択を管理</string>
+    <!-- Photos timeline grid. -->
+    <string name="photos_empty_title">写真はまだありません</string>
+    <string name="photos_empty_body">このデバイスの写真がここに表示されます。</string>
+    <string name="photos_load_error_title">写真を読み込めませんでした</string>
+    <string name="photos_load_error_body">このデバイスの写真を読み取る際に問題が発生しました。もう一度お試しください。</string>
+    <string name="photo_content_description">写真、%1$s</string>
+    <string name="photos_loading">写真を読み込み中</string>
+    <string name="month_unknown">日付不明</string>
+    <!-- Photo viewer. -->
+    <string name="viewer_action_favorite">お気に入りに追加</string>
+    <string name="viewer_action_unfavorite">お気に入りから削除</string>
+    <string name="viewer_action_info">写真の詳細</string>
+    <string name="viewer_action_share">写真を共有</string>
+    <string name="viewer_load_error">この写真を開けませんでした</string>
+    <string name="viewer_loading">写真を読み込み中</string>
+    <string name="viewer_share_chooser">写真を共有</string>
+    <string name="viewer_info_title">詳細</string>
+    <string name="viewer_info_album">アルバム</string>
+    <string name="viewer_info_date">撮影日</string>
+    <string name="viewer_info_dimensions">解像度</string>
+    <string name="viewer_info_size">ファイルサイズ</string>
+    <string name="viewer_info_type">種類</string>
+    <string name="viewer_date_unknown">日付不明</string>
+    <string name="viewer_unavailable">この写真は利用できなくなりました。</string>
+    <!-- Albums. -->
+    <string name="albums_empty_title">アルバムはまだありません</string>
+    <string name="albums_empty_body">このデバイスに写真があると、アルバムがここに表示されます。</string>
+    <string name="album_unknown_name">不明なアルバム</string>
+    <string name="album_not_found">このアルバムは利用できなくなりました。</string>
+    <string name="albums_select_hint">写真を表示するにはアルバムを選択してください。</string>
+    <plurals name="album_photo_count">
+        <item quantity="other">%1$d 枚の写真</item>
+    </plurals>
+    <!-- Favorites. -->
+    <string name="favorites_empty_title">お気に入りはまだありません</string>
+    <string name="favorites_empty_body">写真のハートをタップすると、ここに追加されます。</string>
+    <!-- Settings screen. -->
+    <string name="settings_section_appearance">外観</string>
+    <string name="setting_dark_mode">ダーク テーマ</string>
+    <string name="dark_system">システムのデフォルト</string>
+    <string name="dark_light">ライト</string>
+    <string name="dark_dark">ダーク</string>
+    <string name="setting_dynamic_color">ダイナミック カラー</string>
+    <string name="setting_dynamic_color_desc">壁紙の色を使用します。</string>
+    <string name="setting_dynamic_color_unavailable">Android 12 以降が必要です</string>
+    <string name="setting_theme_color">テーマ カラー</string>
+    <string name="setting_theme_color_desc">ダイナミック カラーがオフのときに使用されます。</string>
+    <string name="setting_theme_color_disabled">色を選ぶにはダイナミック カラーをオフにしてください。</string>
+    <string name="theme_custom">カスタム</string>
+    <string name="theme_preset_lime">ライム</string>
+    <string name="theme_preset_yellow">イエロー</string>
+    <string name="theme_preset_amber">アンバー</string>
+    <string name="theme_preset_orange">オレンジ</string>
+    <string name="theme_preset_cyan">シアン</string>
+    <string name="theme_preset_green">グリーン</string>
+    <string name="theme_preset_blue">ブルー</string>
+    <string name="theme_preset_teal">ティール</string>
+    <string name="theme_preset_red">レッド</string>
+    <string name="theme_preset_pink">ピンク</string>
+    <string name="theme_preset_purple">パープル</string>
+    <string name="theme_preset_sepia">セピア</string>
+    <string name="theme_preset_olive">オリーブ</string>
+    <string name="theme_preset_ocean">オーシャン</string>
+    <string name="theme_preset_rose">ローズ</string>
+    <string name="theme_preset_lavender">ラベンダー</string>
+    <string name="theme_preset_paper">ペーパー</string>
+    <string name="theme_preset_moss">モス</string>
+    <string name="theme_preset_slate">スレート</string>
+    <string name="theme_preset_wisteria">藤</string>
+    <string name="theme_preset_sand">サンド</string>
+    <string name="theme_preset_monochrome">モノクロ</string>
+    <string name="settings_section_language">言語</string>
+    <string name="setting_language">アプリの言語</string>
+    <string name="language_system">システムのデフォルト</string>
+    <string name="settings_section_about">このアプリについて</string>
+    <string name="setting_about">Material Gallery について</string>
+    <!-- About screen. -->
+    <string name="screen_about">このアプリについて</string>
+    <string name="screen_licenses">ライセンス</string>
+    <string name="about_version">バージョン %1$s</string>
+    <string name="about_tagline">写真のためのプライベートでオフラインのギャラリー。</string>
+    <string name="about_privacy_section">プライバシー</string>
+    <string name="about_privacy">プライバシー ポリシー</string>
+    <string name="about_privacy_desc">Material Gallery によるデータの取り扱い</string>
+    <string name="privacy_title">プライバシー ポリシー</string>
+    <string name="privacy_body">Material Gallery は完全にオフラインで動作します。インターネット権限を要求せず、ネットワーク アクセスもなく、分析、広告、トラッカー、アカウントは含まれていません。\n\nこのアプリは読み取り専用です。このデバイスの写真を表示するためだけにアクセスを要求し、写真を編集、移動、削除することはありません。お気に入り、設定、言語の選択はすべてこのデバイスのアプリ専用ストレージに保存されます。\n\n写真が共有されるのは、ユーザーが選んだアプリで共有を選んだときだけです。アップロードや同期は一切行われません。</string>
+    <string name="about_source">ソースコード</string>
+    <string name="about_source_desc">GitHub で Material Gallery を見る</string>
+    <string name="about_licenses">ライセンス</string>
+    <string name="about_licenses_desc">オープンソース ライセンスとサードパーティの通知</string>
+    <string name="about_support">サポート</string>
+    <string name="about_support_issue">問題を報告</string>
+    <string name="about_support_issue_desc">GitHub で Issue を作成</string>
+    <string name="about_more_apps">その他の Material Apps</string>
+    <string name="about_more_apps_desc">Material デザインのオープンソース アプリをもっと見る。</string>
+    <string name="about_contact">お問い合わせ</string>
+    <string name="contact_github">GitHub</string>
+    <string name="contact_email">メール</string>
+    <string name="about_app_license">アプリのライセンス</string>
+    <!-- Licenses screen. -->
+    <string name="licenses_empty">ライセンス ファイルが見つかりません。</string>
+    <string name="license_view">ライセンスを表示</string>
+    <string name="license_unavailable">ライセンス テキストを利用できません。</string>
+</resources>

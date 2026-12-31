@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Material Gallery</string>
+    <!-- App chrome and navigation. -->
+    <string name="tab_photos">Photos</string>
+    <string name="tab_albums">Albums</string>
+    <string name="tab_favorites">Favoris</string>
+    <string name="tab_settings">Paramètres</string>
+    <string name="nav_back">Retour</string>
+    <string name="action_retry">Réessayer</string>
+    <string name="action_close">Fermer</string>
+    <!-- Photo access permission. -->
+    <string name="permission_title">Accès aux photos requis</string>
+    <string name="permission_body">Material Gallery a besoin d\'un accès en lecture pour afficher les photos de cet appareil. Elle fonctionne hors ligne et ne modifie, n\'envoie ni ne supprime jamais vos photos.</string>
+    <string name="permission_allow">Autoriser l\'accès</string>
+    <string name="permission_open_settings">Ouvrir les paramètres</string>
+    <string name="permission_privacy_note">Vos photos restent sur cet appareil. Rien n\'est envoyé où que ce soit.</string>
+    <string name="permission_partial_banner">Affichage des photos que vous avez sélectionnées uniquement.</string>
+    <string name="permission_manage">Gérer la sélection</string>
+    <!-- Photos timeline grid. -->
+    <string name="photos_empty_title">Aucune photo pour l\'instant</string>
+    <string name="photos_empty_body">Les photos de cet appareil apparaîtront ici.</string>
+    <string name="photos_load_error_title">Impossible de charger vos photos</string>
+    <string name="photos_load_error_body">Une erreur s\'est produite lors de la lecture des photos de cet appareil. Réessayez.</string>
+    <string name="photo_content_description">Photo, %1$s</string>
+    <string name="photos_loading">Chargement des photos</string>
+    <string name="month_unknown">Date inconnue</string>
+    <!-- Photo viewer. -->
+    <string name="viewer_action_favorite">Ajouter aux favoris</string>
+    <string name="viewer_action_unfavorite">Retirer des favoris</string>
+    <string name="viewer_action_info">Détails de la photo</string>
+    <string name="viewer_action_share">Partager la photo</string>
+    <string name="viewer_load_error">Impossible d\'ouvrir cette photo</string>
+    <string name="viewer_loading">Chargement de la photo</string>
+    <string name="viewer_share_chooser">Partager la photo</string>
+    <string name="viewer_info_title">Détails</string>
+    <string name="viewer_info_album">Album</string>
+    <string name="viewer_info_date">Date de prise de vue</string>
+    <string name="viewer_info_dimensions">Dimensions</string>
+    <string name="viewer_info_size">Taille</string>
+    <string name="viewer_info_type">Type</string>
+    <string name="viewer_date_unknown">Date inconnue</string>
+    <string name="viewer_unavailable">Cette photo n\'est plus disponible.</string>
+    <!-- Albums. -->
+    <string name="albums_empty_title">Aucun album pour l\'instant</string>
+    <string name="albums_empty_body">Les albums apparaîtront ici lorsque cet appareil contiendra des photos.</string>
+    <string name="album_unknown_name">Album inconnu</string>
+    <string name="album_not_found">Cet album n\'est plus disponible.</string>
+    <string name="albums_select_hint">Sélectionnez un album pour afficher ses photos.</string>
+    <plurals name="album_photo_count">
+        <item quantity="one">%1$d photo</item>
+        <item quantity="other">%1$d photos</item>
+    </plurals>
+    <!-- Favorites. -->
+    <string name="favorites_empty_title">Aucun favori pour l\'instant</string>
+    <string name="favorites_empty_body">Touchez le cœur d\'une photo pour l\'ajouter ici.</string>
+    <!-- Settings screen. -->
+    <string name="settings_section_appearance">Apparence</string>
+    <string name="setting_dark_mode">Thème sombre</string>
+    <string name="dark_system">Par défaut du système</string>
+    <string name="dark_light">Clair</string>
+    <string name="dark_dark">Sombre</string>
+    <string name="setting_dynamic_color">Couleur dynamique</string>
+    <string name="setting_dynamic_color_desc">Utilise les couleurs de votre fond d\'écran.</string>
+    <string name="setting_dynamic_color_unavailable">Nécessite Android 12 ou version ultérieure</string>
+    <string name="setting_theme_color">Couleur du thème</string>
+    <string name="setting_theme_color_desc">Utilisée lorsque la couleur dynamique est désactivée.</string>
+    <string name="setting_theme_color_disabled">Désactivez la couleur dynamique pour choisir une couleur.</string>
+    <string name="theme_custom">Personnalisée</string>
+    <string name="theme_preset_lime">Citron vert</string>
+    <string name="theme_preset_yellow">Jaune</string>
+    <string name="theme_preset_amber">Ambre</string>
+    <string name="theme_preset_orange">Orange</string>
+    <string name="theme_preset_cyan">Cyan</string>
+    <string name="theme_preset_green">Vert</string>
+    <string name="theme_preset_blue">Bleu</string>
+    <string name="theme_preset_teal">Sarcelle</string>
+    <string name="theme_preset_red">Rouge</string>
+    <string name="theme_preset_pink">Rose</string>
+    <string name="theme_preset_purple">Violet</string>
+    <string name="theme_preset_sepia">Sépia</string>
+    <string name="theme_preset_olive">Olive</string>
+    <string name="theme_preset_ocean">Océan</string>
+    <string name="theme_preset_rose">Rosé</string>
+    <string name="theme_preset_lavender">Lavande</string>
+    <string name="theme_preset_paper">Papier</string>
+    <string name="theme_preset_moss">Mousse</string>
+    <string name="theme_preset_slate">Ardoise</string>
+    <string name="theme_preset_wisteria">Glycine</string>
+    <string name="theme_preset_sand">Sable</string>
+    <string name="theme_preset_monochrome">Monochrome</string>
+    <string name="settings_section_language">Langue</string>
+    <string name="setting_language">Langue de l\'application</string>
+    <string name="language_system">Par défaut du système</string>
+    <string name="settings_section_about">À propos</string>
+    <string name="setting_about">À propos de Material Gallery</string>
+    <!-- About screen. -->
+    <string name="screen_about">À propos</string>
+    <string name="screen_licenses">Licences</string>
+    <string name="about_version">Version %1$s</string>
+    <string name="about_tagline">Une galerie privée et hors ligne pour vos photos.</string>
+    <string name="about_privacy_section">Confidentialité</string>
+    <string name="about_privacy">Politique de confidentialité</string>
+    <string name="about_privacy_desc">Comment Material Gallery gère vos données</string>
+    <string name="privacy_title">Politique de confidentialité</string>
+    <string name="privacy_body">Material Gallery fonctionne entièrement hors ligne. Elle ne demande pas l\'autorisation d\'accès à Internet, n\'a aucun accès réseau et ne contient ni analyse, ni publicités, ni traqueurs, ni comptes.\n\nL\'application est en lecture seule. Elle demande l\'accès aux photos de cet appareil uniquement pour les afficher et ne les modifie, ne les déplace ni ne les supprime jamais. Vos favoris, paramètres et votre choix de langue restent sur cet appareil dans le stockage privé de l\'application.\n\nUne photo n\'est partagée que lorsque vous choisissez de la partager, via l\'application que vous sélectionnez. Rien n\'est envoyé ni synchronisé.</string>
+    <string name="about_source">Code source</string>
+    <string name="about_source_desc">Voir Material Gallery sur GitHub</string>
+    <string name="about_licenses">Licences</string>
+    <string name="about_licenses_desc">Licences open source et mentions tierces</string>
+    <string name="about_support">Assistance</string>
+    <string name="about_support_issue">Signaler un problème</string>
+    <string name="about_support_issue_desc">Ouvrir un ticket sur GitHub</string>
+    <string name="about_more_apps">Plus de Material Apps</string>
+    <string name="about_more_apps_desc">Découvrez d\'autres applications open source au design Material.</string>
+    <string name="about_contact">Contact</string>
+    <string name="contact_github">GitHub</string>
+    <string name="contact_email">E-mail</string>
+    <string name="about_app_license">Licence de l\'application</string>
+    <!-- Licenses screen. -->
+    <string name="licenses_empty">Aucun fichier de licence trouvé.</string>
+    <string name="license_view">Voir la licence</string>
+    <string name="license_unavailable">Texte de licence indisponible.</string>
+</resources>

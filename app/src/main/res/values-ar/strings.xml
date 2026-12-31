@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Material Gallery</string>
+    <!-- App chrome and navigation. -->
+    <string name="tab_photos">الصور</string>
+    <string name="tab_albums">الألبومات</string>
+    <string name="tab_favorites">المفضلة</string>
+    <string name="tab_settings">الإعدادات</string>
+    <string name="nav_back">رجوع</string>
+    <string name="action_retry">إعادة المحاولة</string>
+    <string name="action_close">إغلاق</string>
+    <!-- Photo access permission. -->
+    <string name="permission_title">مطلوب إذن الوصول إلى الصور</string>
+    <string name="permission_body">يحتاج Material Gallery إلى إذن القراءة لعرض الصور على هذا الجهاز. يعمل دون اتصال ولا يعدّل صورك أو يرفعها أو يحذفها أبدًا.</string>
+    <string name="permission_allow">السماح بالوصول</string>
+    <string name="permission_open_settings">فتح الإعدادات</string>
+    <string name="permission_privacy_note">تبقى صورك على هذا الجهاز. لا يُرسل أي شيء إلى أي مكان.</string>
+    <string name="permission_partial_banner">يتم عرض الصور التي حددتها فقط.</string>
+    <string name="permission_manage">إدارة التحديد</string>
+    <!-- Photos timeline grid. -->
+    <string name="photos_empty_title">لا توجد صور بعد</string>
+    <string name="photos_empty_body">ستظهر الصور الموجودة على هذا الجهاز هنا.</string>
+    <string name="photos_load_error_title">تعذر تحميل صورك</string>
+    <string name="photos_load_error_body">حدث خطأ أثناء قراءة صور هذا الجهاز. حاول مرة أخرى.</string>
+    <string name="photo_content_description">صورة، %1$s</string>
+    <string name="photos_loading">جارٍ تحميل الصور</string>
+    <string name="month_unknown">تاريخ غير معروف</string>
+    <!-- Photo viewer. -->
+    <string name="viewer_action_favorite">إضافة إلى المفضلة</string>
+    <string name="viewer_action_unfavorite">إزالة من المفضلة</string>
+    <string name="viewer_action_info">تفاصيل الصورة</string>
+    <string name="viewer_action_share">مشاركة الصورة</string>
+    <string name="viewer_load_error">تعذر فتح هذه الصورة</string>
+    <string name="viewer_loading">جارٍ تحميل الصورة</string>
+    <string name="viewer_share_chooser">مشاركة الصورة</string>
+    <string name="viewer_info_title">التفاصيل</string>
+    <string name="viewer_info_album">الألبوم</string>
+    <string name="viewer_info_date">تاريخ الالتقاط</string>
+    <string name="viewer_info_dimensions">الأبعاد</string>
+    <string name="viewer_info_size">الحجم</string>
+    <string name="viewer_info_type">النوع</string>
+    <string name="viewer_date_unknown">تاريخ غير معروف</string>
+    <string name="viewer_unavailable">هذه الصورة لم تعد متاحة.</string>
+    <!-- Albums. -->
+    <string name="albums_empty_title">لا توجد ألبومات بعد</string>
+    <string name="albums_empty_body">تظهر الألبومات هنا عند وجود صور على هذا الجهاز.</string>
+    <string name="album_unknown_name">ألبوم غير معروف</string>
+    <string name="album_not_found">هذا الألبوم لم يعد متاحًا.</string>
+    <string name="albums_select_hint">اختر ألبومًا لعرض صوره.</string>
+    <plurals name="album_photo_count">
+        <item quantity="zero">لا توجد صور (%1$d)</item>
+        <item quantity="one">صورة واحدة (%1$d)</item>
+        <item quantity="two">صورتان (%1$d)</item>
+        <item quantity="few">%1$d صور</item>
+        <item quantity="many">%1$d صورة</item>
+        <item quantity="other">%1$d صورة</item>
+    </plurals>
+    <!-- Favorites. -->
+    <string name="favorites_empty_title">لا توجد مفضلات بعد</string>
+    <string name="favorites_empty_body">اضغط على القلب في أي صورة لإضافتها هنا.</string>
+    <!-- Settings screen. -->
+    <string name="settings_section_appearance">المظهر</string>
+    <string name="setting_dark_mode">الوضع الداكن</string>
+    <string name="dark_system">حسب النظام</string>
+    <string name="dark_light">فاتح</string>
+    <string name="dark_dark">داكن</string>
+    <string name="setting_dynamic_color">الألوان الديناميكية</string>
+    <string name="setting_dynamic_color_desc">استخدام الألوان من خلفية الشاشة.</string>
+    <string name="setting_dynamic_color_unavailable">يتطلب Android 12 أو أحدث</string>
+    <string name="setting_theme_color">لون الثيم</string>
+    <string name="setting_theme_color_desc">يُستخدم عند إيقاف الألوان الديناميكية.</string>
+    <string name="setting_theme_color_disabled">أوقف الألوان الديناميكية لاختيار لون.</string>
+    <string name="theme_custom">مخصص</string>
+    <string name="theme_preset_lime">ليموني</string>
+    <string name="theme_preset_yellow">أصفر</string>
+    <string name="theme_preset_amber">كهرماني</string>
+    <string name="theme_preset_orange">برتقالي</string>
+    <string name="theme_preset_cyan">سماوي</string>
+    <string name="theme_preset_green">أخضر</string>
+    <string name="theme_preset_blue">أزرق</string>
+    <string name="theme_preset_teal">تركوازي</string>
+    <string name="theme_preset_red">أحمر</string>
+    <string name="theme_preset_pink">وردي</string>
+    <string name="theme_preset_purple">بنفسجي</string>
+    <string name="theme_preset_sepia">سيبيا</string>
+    <string name="theme_preset_olive">زيتوني</string>
+    <string name="theme_preset_ocean">محيط</string>
+    <string name="theme_preset_rose">زهري</string>
+    <string name="theme_preset_lavender">لافندر</string>
+    <string name="theme_preset_paper">ورقي</string>
+    <string name="theme_preset_moss">طحلبي</string>
+    <string name="theme_preset_slate">أردوازي</string>
+    <string name="theme_preset_wisteria">ويستيريا</string>
+    <string name="theme_preset_sand">رملي</string>
+    <string name="theme_preset_monochrome">أحادي اللون</string>
+    <string name="settings_section_language">اللغة</string>
+    <string name="setting_language">لغة التطبيق</string>
+    <string name="language_system">حسب النظام</string>
+    <string name="settings_section_about">حول</string>
+    <string name="setting_about">حول Material Gallery</string>
+    <!-- About screen. -->
+    <string name="screen_about">حول</string>
+    <string name="screen_licenses">التراخيص</string>
+    <string name="about_version">الإصدار %1$s</string>
+    <string name="about_tagline">معرض خاص يعمل دون اتصال لصورك.</string>
+    <string name="about_privacy_section">الخصوصية</string>
+    <string name="about_privacy">سياسة الخصوصية</string>
+    <string name="about_privacy_desc">كيف يتعامل Material Gallery مع بياناتك</string>
+    <string name="privacy_title">سياسة الخصوصية</string>
+    <string name="privacy_body">يعمل Material Gallery دون اتصال تمامًا. لا يطلب إذن الإنترنت، وليس لديه وصول إلى الشبكة، ولا يحتوي على أي تحليلات أو إعلانات أو متتبعات أو حسابات.\n\nالتطبيق للقراءة فقط. يطلب الوصول إلى الصور على هذا الجهاز لعرضها فقط، ولا يعدّلها أو ينقلها أو يحذفها أبدًا. تبقى مفضلاتك وإعداداتك واختيار اللغة على هذا الجهاز في التخزين الخاص بالتطبيق.\n\nلا تتم مشاركة أي صورة إلا عندما تختار مشاركتها عبر التطبيق الذي تختاره. لا يتم رفع أو مزامنة أي شيء.</string>
+    <string name="about_source">الكود المصدري</string>
+    <string name="about_source_desc">عرض Material Gallery على GitHub</string>
+    <string name="about_licenses">التراخيص</string>
+    <string name="about_licenses_desc">تراخيص المصادر المفتوحة وإشعارات الأطراف الثالثة</string>
+    <string name="about_support">الدعم</string>
+    <string name="about_support_issue">الإبلاغ عن مشكلة</string>
+    <string name="about_support_issue_desc">فتح مشكلة على GitHub</string>
+    <string name="about_more_apps">المزيد من تطبيقات Material</string>
+    <string name="about_more_apps_desc">شاهد المزيد من التطبيقات مفتوحة المصدر بتصميم Material.</string>
+    <string name="about_contact">التواصل</string>
+    <string name="contact_github">GitHub</string>
+    <string name="contact_email">البريد الإلكتروني</string>
+    <string name="about_app_license">ترخيص التطبيق</string>
+    <!-- Licenses screen. -->
+    <string name="licenses_empty">لم يتم العثور على ملفات تراخيص.</string>
+    <string name="license_view">عرض الترخيص</string>
+    <string name="license_unavailable">نص الترخيص غير متاح.</string>
+</resources>

@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Material Gallery</string>
+    <!-- App chrome and navigation. -->
+    <string name="tab_photos">Fotos</string>
+    <string name="tab_albums">Alben</string>
+    <string name="tab_favorites">Favoriten</string>
+    <string name="tab_settings">Einstellungen</string>
+    <string name="nav_back">Zurück</string>
+    <string name="action_retry">Erneut versuchen</string>
+    <string name="action_close">Schließen</string>
+    <!-- Photo access permission. -->
+    <string name="permission_title">Fotozugriff erforderlich</string>
+    <string name="permission_body">Material Gallery benötigt Lesezugriff, um die Fotos auf diesem Gerät anzuzeigen. Die App funktioniert offline und ändert, lädt hoch oder löscht deine Fotos niemals.</string>
+    <string name="permission_allow">Zugriff erlauben</string>
+    <string name="permission_open_settings">Einstellungen öffnen</string>
+    <string name="permission_privacy_note">Deine Fotos bleiben auf diesem Gerät. Nichts wird irgendwohin gesendet.</string>
+    <string name="permission_partial_banner">Es werden nur die von dir ausgewählten Fotos angezeigt.</string>
+    <string name="permission_manage">Auswahl verwalten</string>
+    <!-- Photos timeline grid. -->
+    <string name="photos_empty_title">Noch keine Fotos</string>
+    <string name="photos_empty_body">Fotos auf diesem Gerät werden hier angezeigt.</string>
+    <string name="photos_load_error_title">Fotos konnten nicht geladen werden</string>
+    <string name="photos_load_error_body">Beim Lesen der Fotos auf diesem Gerät ist ein Fehler aufgetreten. Versuche es erneut.</string>
+    <string name="photo_content_description">Foto, %1$s</string>
+    <string name="photos_loading">Fotos werden geladen</string>
+    <string name="month_unknown">Unbekanntes Datum</string>
+    <!-- Photo viewer. -->
+    <string name="viewer_action_favorite">Zu Favoriten hinzufügen</string>
+    <string name="viewer_action_unfavorite">Aus Favoriten entfernen</string>
+    <string name="viewer_action_info">Fotodetails</string>
+    <string name="viewer_action_share">Foto teilen</string>
+    <string name="viewer_load_error">Dieses Foto konnte nicht geöffnet werden</string>
+    <string name="viewer_loading">Foto wird geladen</string>
+    <string name="viewer_share_chooser">Foto teilen</string>
+    <string name="viewer_info_title">Details</string>
+    <string name="viewer_info_album">Album</string>
+    <string name="viewer_info_date">Aufnahmedatum</string>
+    <string name="viewer_info_dimensions">Abmessungen</string>
+    <string name="viewer_info_size">Größe</string>
+    <string name="viewer_info_type">Typ</string>
+    <string name="viewer_date_unknown">Unbekanntes Datum</string>
+    <string name="viewer_unavailable">Dieses Foto ist nicht mehr verfügbar.</string>
+    <!-- Albums. -->
+    <string name="albums_empty_title">Noch keine Alben</string>
+    <string name="albums_empty_body">Alben werden hier angezeigt, wenn sich Fotos auf diesem Gerät befinden.</string>
+    <string name="album_unknown_name">Unbekanntes Album</string>
+    <string name="album_not_found">Dieses Album ist nicht mehr verfügbar.</string>
+    <string name="albums_select_hint">Wähle ein Album aus, um seine Fotos zu sehen.</string>
+    <plurals name="album_photo_count">
+        <item quantity="one">%1$d Foto</item>
+        <item quantity="other">%1$d Fotos</item>
+    </plurals>
+    <!-- Favorites. -->
+    <string name="favorites_empty_title">Noch keine Favoriten</string>
+    <string name="favorites_empty_body">Tippe auf das Herz eines Fotos, um es hier hinzuzufügen.</string>
+    <!-- Settings screen. -->
+    <string name="settings_section_appearance">Darstellung</string>
+    <string name="setting_dark_mode">Dunkles Design</string>
+    <string name="dark_system">Systemstandard</string>
+    <string name="dark_light">Hell</string>
+    <string name="dark_dark">Dunkel</string>
+    <string name="setting_dynamic_color">Dynamische Farbe</string>
+    <string name="setting_dynamic_color_desc">Farben aus deinem Hintergrundbild verwenden.</string>
+    <string name="setting_dynamic_color_unavailable">Erfordert Android 12 oder neuer</string>
+    <string name="setting_theme_color">Themenfarbe</string>
+    <string name="setting_theme_color_desc">Wird verwendet, wenn die dynamische Farbe aus ist.</string>
+    <string name="setting_theme_color_disabled">Schalte die dynamische Farbe aus, um eine Farbe zu wählen.</string>
+    <string name="theme_custom">Benutzerdefiniert</string>
+    <string name="theme_preset_lime">Limette</string>
+    <string name="theme_preset_yellow">Gelb</string>
+    <string name="theme_preset_amber">Bernstein</string>
+    <string name="theme_preset_orange">Orange</string>
+    <string name="theme_preset_cyan">Cyan</string>
+    <string name="theme_preset_green">Grün</string>
+    <string name="theme_preset_blue">Blau</string>
+    <string name="theme_preset_teal">Petrol</string>
+    <string name="theme_preset_red">Rot</string>
+    <string name="theme_preset_pink">Rosa</string>
+    <string name="theme_preset_purple">Violett</string>
+    <string name="theme_preset_sepia">Sepia</string>
+    <string name="theme_preset_olive">Oliv</string>
+    <string name="theme_preset_ocean">Ozean</string>
+    <string name="theme_preset_rose">Rosé</string>
+    <string name="theme_preset_lavender">Lavendel</string>
+    <string name="theme_preset_paper">Papier</string>
+    <string name="theme_preset_moss">Moos</string>
+    <string name="theme_preset_slate">Schiefer</string>
+    <string name="theme_preset_wisteria">Blauregen</string>
+    <string name="theme_preset_sand">Sand</string>
+    <string name="theme_preset_monochrome">Monochrom</string>
+    <string name="settings_section_language">Sprache</string>
+    <string name="setting_language">App-Sprache</string>
+    <string name="language_system">Systemstandard</string>
+    <string name="settings_section_about">Info</string>
+    <string name="setting_about">Über Material Gallery</string>
+    <!-- About screen. -->
+    <string name="screen_about">Info</string>
+    <string name="screen_licenses">Lizenzen</string>
+    <string name="about_version">Version %1$s</string>
+    <string name="about_tagline">Eine private Offline-Galerie für deine Fotos.</string>
+    <string name="about_privacy_section">Datenschutz</string>
+    <string name="about_privacy">Datenschutzerklärung</string>
+    <string name="about_privacy_desc">Wie Material Gallery mit deinen Daten umgeht</string>
+    <string name="privacy_title">Datenschutzerklärung</string>
+    <string name="privacy_body">Material Gallery funktioniert vollständig offline. Die App fordert keine Internetberechtigung an, hat keinen Netzwerkzugriff und enthält keine Analyse-, Werbe- oder Trackingdienste und keine Benutzerkonten.\n\nDie App ist schreibgeschützt. Sie fordert nur Zugriff auf die Fotos auf diesem Gerät an, um sie anzuzeigen, und bearbeitet, verschiebt oder löscht sie niemals. Deine Favoriten, Einstellungen und deine Sprachauswahl bleiben auf diesem Gerät im app-privaten Speicher.\n\nEin Foto wird nur geteilt, wenn du es teilst – über die App, die du auswählst. Nichts wird hochgeladen oder synchronisiert.</string>
+    <string name="about_source">Quellcode</string>
+    <string name="about_source_desc">Material Gallery auf GitHub ansehen</string>
+    <string name="about_licenses">Lizenzen</string>
+    <string name="about_licenses_desc">Open-Source-Lizenzen und Hinweise zu Drittanbietern</string>
+    <string name="about_support">Support</string>
+    <string name="about_support_issue">Problem melden</string>
+    <string name="about_support_issue_desc">Ein Issue auf GitHub öffnen</string>
+    <string name="about_more_apps">Weitere Material Apps</string>
+    <string name="about_more_apps_desc">Entdecke weitere Open-Source-Apps im Material Design.</string>
+    <string name="about_contact">Kontakt</string>
+    <string name="contact_github">GitHub</string>
+    <string name="contact_email">E-Mail</string>
+    <string name="about_app_license">App-Lizenz</string>
+    <!-- Licenses screen. -->
+    <string name="licenses_empty">Keine Lizenzdateien gefunden.</string>
+    <string name="license_view">Lizenz ansehen</string>
+    <string name="license_unavailable">Lizenztext nicht verfügbar.</string>
+</resources>

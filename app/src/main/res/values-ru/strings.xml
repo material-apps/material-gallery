@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Material Gallery</string>
+    <!-- App chrome and navigation. -->
+    <string name="tab_photos">Фото</string>
+    <string name="tab_albums">Альбомы</string>
+    <string name="tab_favorites">Избранное</string>
+    <string name="tab_settings">Настройки</string>
+    <string name="nav_back">Назад</string>
+    <string name="action_retry">Повторить</string>
+    <string name="action_close">Закрыть</string>
+    <!-- Photo access permission. -->
+    <string name="permission_title">Нужен доступ к фото</string>
+    <string name="permission_body">Material Gallery нужен доступ для чтения, чтобы показывать фотографии на этом устройстве. Приложение работает офлайн и никогда не изменяет, не загружает и не удаляет ваши фото.</string>
+    <string name="permission_allow">Разрешить доступ</string>
+    <string name="permission_open_settings">Открыть настройки</string>
+    <string name="permission_privacy_note">Ваши фото остаются на этом устройстве. Ничего никуда не отправляется.</string>
+    <string name="permission_partial_banner">Показаны только выбранные вами фото.</string>
+    <string name="permission_manage">Управлять выбором</string>
+    <!-- Photos timeline grid. -->
+    <string name="photos_empty_title">Фото пока нет</string>
+    <string name="photos_empty_body">Фото на этом устройстве появятся здесь.</string>
+    <string name="photos_load_error_title">Не удалось загрузить ваши фото</string>
+    <string name="photos_load_error_body">При чтении фото на этом устройстве произошла ошибка. Повторите попытку.</string>
+    <string name="photo_content_description">Фото, %1$s</string>
+    <string name="photos_loading">Загрузка фото</string>
+    <string name="month_unknown">Неизвестная дата</string>
+    <!-- Photo viewer. -->
+    <string name="viewer_action_favorite">Добавить в избранное</string>
+    <string name="viewer_action_unfavorite">Убрать из избранного</string>
+    <string name="viewer_action_info">Сведения о фото</string>
+    <string name="viewer_action_share">Поделиться фото</string>
+    <string name="viewer_load_error">Не удалось открыть это фото</string>
+    <string name="viewer_loading">Загрузка фото</string>
+    <string name="viewer_share_chooser">Поделиться фото</string>
+    <string name="viewer_info_title">Сведения</string>
+    <string name="viewer_info_album">Альбом</string>
+    <string name="viewer_info_date">Дата съёмки</string>
+    <string name="viewer_info_dimensions">Размеры</string>
+    <string name="viewer_info_size">Размер</string>
+    <string name="viewer_info_type">Тип</string>
+    <string name="viewer_date_unknown">Неизвестная дата</string>
+    <string name="viewer_unavailable">Это фото больше недоступно.</string>
+    <!-- Albums. -->
+    <string name="albums_empty_title">Альбомов пока нет</string>
+    <string name="albums_empty_body">Альбомы появятся здесь, когда на устройстве будут фото.</string>
+    <string name="album_unknown_name">Неизвестный альбом</string>
+    <string name="album_not_found">Этот альбом больше недоступен.</string>
+    <string name="albums_select_hint">Выберите альбом, чтобы увидеть его фото.</string>
+    <plurals name="album_photo_count">
+        <item quantity="one">%1$d фото</item>
+        <item quantity="few">%1$d фото</item>
+        <item quantity="many">%1$d фото</item>
+        <item quantity="other">%1$d фото</item>
+    </plurals>
+    <!-- Favorites. -->
+    <string name="favorites_empty_title">В избранном пока пусто</string>
+    <string name="favorites_empty_body">Нажмите на сердце на фото, чтобы добавить его сюда.</string>
+    <!-- Settings screen. -->
+    <string name="settings_section_appearance">Оформление</string>
+    <string name="setting_dark_mode">Тёмная тема</string>
+    <string name="dark_system">Как в системе</string>
+    <string name="dark_light">Светлая</string>
+    <string name="dark_dark">Тёмная</string>
+    <string name="setting_dynamic_color">Динамический цвет</string>
+    <string name="setting_dynamic_color_desc">Использовать цвета обоев.</string>
+    <string name="setting_dynamic_color_unavailable">Требуется Android 12 или новее</string>
+    <string name="setting_theme_color">Цвет темы</string>
+    <string name="setting_theme_color_desc">Используется, когда динамический цвет выключен.</string>
+    <string name="setting_theme_color_disabled">Отключите динамический цвет, чтобы выбрать цвет.</string>
+    <string name="theme_custom">Свой</string>
+    <string name="theme_preset_lime">Лаймовый</string>
+    <string name="theme_preset_yellow">Жёлтый</string>
+    <string name="theme_preset_amber">Янтарный</string>
+    <string name="theme_preset_orange">Оранжевый</string>
+    <string name="theme_preset_cyan">Бирюзовый</string>
+    <string name="theme_preset_green">Зелёный</string>
+    <string name="theme_preset_blue">Синий</string>
+    <string name="theme_preset_teal">Морская волна</string>
+    <string name="theme_preset_red">Красный</string>
+    <string name="theme_preset_pink">Розовый</string>
+    <string name="theme_preset_purple">Фиолетовый</string>
+    <string name="theme_preset_sepia">Сепия</string>
+    <string name="theme_preset_olive">Оливковый</string>
+    <string name="theme_preset_ocean">Океан</string>
+    <string name="theme_preset_rose">Пыльная роза</string>
+    <string name="theme_preset_lavender">Лавандовый</string>
+    <string name="theme_preset_paper">Бумага</string>
+    <string name="theme_preset_moss">Мох</string>
+    <string name="theme_preset_slate">Сланцевый</string>
+    <string name="theme_preset_wisteria">Глициния</string>
+    <string name="theme_preset_sand">Песочный</string>
+    <string name="theme_preset_monochrome">Монохромный</string>
+    <string name="settings_section_language">Язык</string>
+    <string name="setting_language">Язык приложения</string>
+    <string name="language_system">Как в системе</string>
+    <string name="settings_section_about">О приложении</string>
+    <string name="setting_about">О приложении Material Gallery</string>
+    <!-- About screen. -->
+    <string name="screen_about">О приложении</string>
+    <string name="screen_licenses">Лицензии</string>
+    <string name="about_version">Версия %1$s</string>
+    <string name="about_tagline">Приватная офлайн-галерея для ваших фото.</string>
+    <string name="about_privacy_section">Конфиденциальность</string>
+    <string name="about_privacy">Политика конфиденциальности</string>
+    <string name="about_privacy_desc">Как Material Gallery обращается с вашими данными</string>
+    <string name="privacy_title">Политика конфиденциальности</string>
+    <string name="privacy_body">Material Gallery работает полностью офлайн. Приложение не запрашивает разрешение на доступ к интернету, не имеет сетевого доступа и не содержит аналитики, рекламы, трекеров или учётных записей.\n\nПриложение работает только на чтение. Оно запрашивает доступ к фотографиям на этом устройстве только для их отображения и никогда не изменяет, не перемещает и не удаляет их. Ваши избранное, настройки и выбор языка хранятся только на этом устройстве в приватном хранилище приложения.\n\nФото передаётся только тогда, когда вы сами решите им поделиться, через выбранное вами приложение. Ничего не загружается и не синхронизируется.</string>
+    <string name="about_source">Исходный код</string>
+    <string name="about_source_desc">Посмотреть Material Gallery на GitHub</string>
+    <string name="about_licenses">Лицензии</string>
+    <string name="about_licenses_desc">Лицензии открытого исходного кода и уведомления третьих сторон</string>
+    <string name="about_support">Поддержка</string>
+    <string name="about_support_issue">Сообщить о проблеме</string>
+    <string name="about_support_issue_desc">Открыть задачу на GitHub</string>
+    <string name="about_more_apps">Другие приложения Material</string>
+    <string name="about_more_apps_desc">Другие приложения с открытым исходным кодом в стиле Material.</string>
+    <string name="about_contact">Контакты</string>
+    <string name="contact_github">GitHub</string>
+    <string name="contact_email">Эл. почта</string>
+    <string name="about_app_license">Лицензия приложения</string>
+    <!-- Licenses screen. -->
+    <string name="licenses_empty">Файлы лицензий не найдены.</string>
+    <string name="license_view">Просмотреть лицензию</string>
+    <string name="license_unavailable">Текст лицензии недоступен.</string>
+</resources>

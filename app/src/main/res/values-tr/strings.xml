@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Material Gallery</string>
+    <!-- App chrome and navigation. -->
+    <string name="tab_photos">Fotoğraflar</string>
+    <string name="tab_albums">Albümler</string>
+    <string name="tab_favorites">Favoriler</string>
+    <string name="tab_settings">Ayarlar</string>
+    <string name="nav_back">Geri</string>
+    <string name="action_retry">Tekrar dene</string>
+    <string name="action_close">Kapat</string>
+    <!-- Photo access permission. -->
+    <string name="permission_title">Fotoğraf erişimi gerekli</string>
+    <string name="permission_body">Material Gallery, bu cihazdaki fotoğrafları göstermek için okuma erişimine ihtiyaç duyar. Çevrimdışı çalışır ve fotoğraflarınızı asla değiştirmez, yüklemez veya silmez.</string>
+    <string name="permission_allow">Erişime izin ver</string>
+    <string name="permission_open_settings">Ayarları aç</string>
+    <string name="permission_privacy_note">Fotoğraflarınız bu cihazda kalır. Hiçbir şey hiçbir yere gönderilmez.</string>
+    <string name="permission_partial_banner">Yalnızca seçtiğiniz fotoğraflar gösteriliyor.</string>
+    <string name="permission_manage">Seçimi yönet</string>
+    <!-- Photos timeline grid. -->
+    <string name="photos_empty_title">Henüz fotoğraf yok</string>
+    <string name="photos_empty_body">Bu cihazdaki fotoğraflar burada görünecek.</string>
+    <string name="photos_load_error_title">Fotoğraflarınız yüklenemedi</string>
+    <string name="photos_load_error_body">Bu cihazdaki fotoğraflar okunurken bir sorun oluştu. Tekrar deneyin.</string>
+    <string name="photo_content_description">Fotoğraf, %1$s</string>
+    <string name="photos_loading">Fotoğraflar yükleniyor</string>
+    <string name="month_unknown">Bilinmeyen tarih</string>
+    <!-- Photo viewer. -->
+    <string name="viewer_action_favorite">Favorilere ekle</string>
+    <string name="viewer_action_unfavorite">Favorilerden kaldır</string>
+    <string name="viewer_action_info">Fotoğraf ayrıntıları</string>
+    <string name="viewer_action_share">Fotoğrafı paylaş</string>
+    <string name="viewer_load_error">Bu fotoğraf açılamadı</string>
+    <string name="viewer_loading">Fotoğraf yükleniyor</string>
+    <string name="viewer_share_chooser">Fotoğrafı paylaş</string>
+    <string name="viewer_info_title">Ayrıntılar</string>
+    <string name="viewer_info_album">Albüm</string>
+    <string name="viewer_info_date">Çekim tarihi</string>
+    <string name="viewer_info_dimensions">Boyutlar</string>
+    <string name="viewer_info_size">Boyut</string>
+    <string name="viewer_info_type">Tür</string>
+    <string name="viewer_date_unknown">Bilinmeyen tarih</string>
+    <string name="viewer_unavailable">Bu fotoğraf artık kullanılamıyor.</string>
+    <!-- Albums. -->
+    <string name="albums_empty_title">Henüz albüm yok</string>
+    <string name="albums_empty_body">Bu cihazda fotoğraf olduğunda albümler burada görünür.</string>
+    <string name="album_unknown_name">Bilinmeyen albüm</string>
+    <string name="album_not_found">Bu albüm artık kullanılamıyor.</string>
+    <string name="albums_select_hint">Fotoğraflarını görmek için bir albüm seçin.</string>
+    <plurals name="album_photo_count">
+        <item quantity="one">%1$d fotoğraf</item>
+        <item quantity="other">%1$d fotoğraf</item>
+    </plurals>
+    <!-- Favorites. -->
+    <string name="favorites_empty_title">Henüz favori yok</string>
+    <string name="favorites_empty_body">Buraya eklemek için bir fotoğrafın üzerindeki kalbe dokunun.</string>
+    <!-- Settings screen. -->
+    <string name="settings_section_appearance">Görünüm</string>
+    <string name="setting_dark_mode">Koyu tema</string>
+    <string name="dark_system">Sistem varsayılanı</string>
+    <string name="dark_light">Açık</string>
+    <string name="dark_dark">Koyu</string>
+    <string name="setting_dynamic_color">Dinamik renk</string>
+    <string name="setting_dynamic_color_desc">Duvar kağıdınızdaki renkleri kullanın.</string>
+    <string name="setting_dynamic_color_unavailable">Android 12 veya üstünü gerektirir</string>
+    <string name="setting_theme_color">Tema rengi</string>
+    <string name="setting_theme_color_desc">Dinamik renk kapalıyken kullanılır.</string>
+    <string name="setting_theme_color_disabled">Renk seçmek için dinamik rengi kapatın.</string>
+    <string name="theme_custom">Özel</string>
+    <string name="theme_preset_lime">Misket limonu</string>
+    <string name="theme_preset_yellow">Sarı</string>
+    <string name="theme_preset_amber">Kehribar</string>
+    <string name="theme_preset_orange">Turuncu</string>
+    <string name="theme_preset_cyan">Camgöbeği</string>
+    <string name="theme_preset_green">Yeşil</string>
+    <string name="theme_preset_blue">Mavi</string>
+    <string name="theme_preset_teal">Turkuaz</string>
+    <string name="theme_preset_red">Kırmızı</string>
+    <string name="theme_preset_pink">Pembe</string>
+    <string name="theme_preset_purple">Mor</string>
+    <string name="theme_preset_sepia">Sepya</string>
+    <string name="theme_preset_olive">Zeytin</string>
+    <string name="theme_preset_ocean">Okyanus</string>
+    <string name="theme_preset_rose">Gül</string>
+    <string name="theme_preset_lavender">Lavanta</string>
+    <string name="theme_preset_paper">Kağıt</string>
+    <string name="theme_preset_moss">Yosun</string>
+    <string name="theme_preset_slate">Kayrak</string>
+    <string name="theme_preset_wisteria">Mor salkım</string>
+    <string name="theme_preset_sand">Kum</string>
+    <string name="theme_preset_monochrome">Tek renkli</string>
+    <string name="settings_section_language">Dil</string>
+    <string name="setting_language">Uygulama dili</string>
+    <string name="language_system">Sistem varsayılanı</string>
+    <string name="settings_section_about">Hakkında</string>
+    <string name="setting_about">Material Gallery hakkında</string>
+    <!-- About screen. -->
+    <string name="screen_about">Hakkında</string>
+    <string name="screen_licenses">Lisanslar</string>
+    <string name="about_version">Sürüm %1$s</string>
+    <string name="about_tagline">Fotoğraflarınız için gizli, çevrimdışı bir galeri.</string>
+    <string name="about_privacy_section">Gizlilik</string>
+    <string name="about_privacy">Gizlilik politikası</string>
+    <string name="about_privacy_desc">Material Gallery verilerinizi nasıl işler</string>
+    <string name="privacy_title">Gizlilik politikası</string>
+    <string name="privacy_body">Material Gallery tamamen çevrimdışı çalışır. İnternet izni istemez, ağ erişimi yoktur; analiz, reklam, izleyici veya hesap içermez.\n\nUygulama salt okunurdur. Yalnızca göstermek için bu cihazdaki fotoğraflara erişim ister ve fotoğrafları asla düzenlemez, taşımaz veya silmez. Favorileriniz, ayarlarınız ve dil seçiminiz uygulamaya özel depolamada bu cihazda kalır.\n\nBir fotoğraf yalnızca siz paylaşmayı seçtiğinizde, seçtiğiniz uygulama üzerinden paylaşılır. Hiçbir şey yüklenmez veya eşitlenmez.</string>
+    <string name="about_source">Kaynak kodu</string>
+    <string name="about_source_desc">Material Gallery\'ı GitHub\'da görüntüle</string>
+    <string name="about_licenses">Lisanslar</string>
+    <string name="about_licenses_desc">Açık kaynak lisansları ve üçüncü taraf bildirimleri</string>
+    <string name="about_support">Destek</string>
+    <string name="about_support_issue">Sorun bildir</string>
+    <string name="about_support_issue_desc">GitHub\'da sorun aç</string>
+    <string name="about_more_apps">Daha fazla Material Apps</string>
+    <string name="about_more_apps_desc">Material tasarımlı daha fazla açık kaynak uygulama görün.</string>
+    <string name="about_contact">İletişim</string>
+    <string name="contact_github">GitHub</string>
+    <string name="contact_email">E-posta</string>
+    <string name="about_app_license">Uygulama lisansı</string>
+    <!-- Licenses screen. -->
+    <string name="licenses_empty">Lisans dosyası bulunamadı.</string>
+    <string name="license_view">Lisansı görüntüle</string>
+    <string name="license_unavailable">Lisans metni kullanılamıyor.</string>
+</resources>

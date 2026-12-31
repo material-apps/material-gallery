@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Material Gallery</string>
+    <!-- App chrome and navigation. -->
+    <string name="tab_photos">Ảnh</string>
+    <string name="tab_albums">Album</string>
+    <string name="tab_favorites">Yêu thích</string>
+    <string name="tab_settings">Cài đặt</string>
+    <string name="nav_back">Quay lại</string>
+    <string name="action_retry">Thử lại</string>
+    <string name="action_close">Đóng</string>
+    <!-- Photo access permission. -->
+    <string name="permission_title">Cần quyền truy cập ảnh</string>
+    <string name="permission_body">Material Gallery cần quyền đọc để hiển thị ảnh trên thiết bị này. Ứng dụng hoạt động ngoại tuyến và không bao giờ thay đổi, tải lên hay xóa ảnh của bạn.</string>
+    <string name="permission_allow">Cho phép truy cập</string>
+    <string name="permission_open_settings">Mở cài đặt</string>
+    <string name="permission_privacy_note">Ảnh của bạn được giữ trên thiết bị này. Không có gì được gửi đi đâu cả.</string>
+    <string name="permission_partial_banner">Chỉ hiển thị những ảnh bạn đã chọn.</string>
+    <string name="permission_manage">Quản lý lựa chọn</string>
+    <!-- Photos timeline grid. -->
+    <string name="photos_empty_title">Chưa có ảnh nào</string>
+    <string name="photos_empty_body">Ảnh trên thiết bị này sẽ xuất hiện ở đây.</string>
+    <string name="photos_load_error_title">Không thể tải ảnh của bạn</string>
+    <string name="photos_load_error_body">Đã xảy ra lỗi khi đọc ảnh trên thiết bị này. Thử lại.</string>
+    <string name="photo_content_description">Ảnh, %1$s</string>
+    <string name="photos_loading">Đang tải ảnh</string>
+    <string name="month_unknown">Ngày không xác định</string>
+    <!-- Photo viewer. -->
+    <string name="viewer_action_favorite">Thêm vào yêu thích</string>
+    <string name="viewer_action_unfavorite">Xóa khỏi yêu thích</string>
+    <string name="viewer_action_info">Chi tiết ảnh</string>
+    <string name="viewer_action_share">Chia sẻ ảnh</string>
+    <string name="viewer_load_error">Không thể mở ảnh này</string>
+    <string name="viewer_loading">Đang tải ảnh</string>
+    <string name="viewer_share_chooser">Chia sẻ ảnh</string>
+    <string name="viewer_info_title">Chi tiết</string>
+    <string name="viewer_info_album">Album</string>
+    <string name="viewer_info_date">Ngày chụp</string>
+    <string name="viewer_info_dimensions">Kích thước</string>
+    <string name="viewer_info_size">Dung lượng</string>
+    <string name="viewer_info_type">Loại</string>
+    <string name="viewer_date_unknown">Ngày không xác định</string>
+    <string name="viewer_unavailable">Ảnh này không còn khả dụng.</string>
+    <!-- Albums. -->
+    <string name="albums_empty_title">Chưa có album nào</string>
+    <string name="albums_empty_body">Album xuất hiện ở đây khi có ảnh trên thiết bị này.</string>
+    <string name="album_unknown_name">Album không xác định</string>
+    <string name="album_not_found">Album này không còn khả dụng.</string>
+    <string name="albums_select_hint">Chọn một album để xem ảnh của album đó.</string>
+    <plurals name="album_photo_count">
+        <item quantity="other">%1$d ảnh</item>
+    </plurals>
+    <!-- Favorites. -->
+    <string name="favorites_empty_title">Chưa có yêu thích nào</string>
+    <string name="favorites_empty_body">Nhấn vào biểu tượng trái tim trên ảnh để thêm vào đây.</string>
+    <!-- Settings screen. -->
+    <string name="settings_section_appearance">Giao diện</string>
+    <string name="setting_dark_mode">Giao diện tối</string>
+    <string name="dark_system">Mặc định hệ thống</string>
+    <string name="dark_light">Sáng</string>
+    <string name="dark_dark">Tối</string>
+    <string name="setting_dynamic_color">Màu động</string>
+    <string name="setting_dynamic_color_desc">Dùng màu từ hình nền của bạn.</string>
+    <string name="setting_dynamic_color_unavailable">Yêu cầu Android 12 trở lên</string>
+    <string name="setting_theme_color">Màu chủ đề</string>
+    <string name="setting_theme_color_desc">Được dùng khi tắt màu động.</string>
+    <string name="setting_theme_color_disabled">Tắt màu động để chọn màu.</string>
+    <string name="theme_custom">Tùy chỉnh</string>
+    <string name="theme_preset_lime">Xanh chanh</string>
+    <string name="theme_preset_yellow">Vàng</string>
+    <string name="theme_preset_amber">Hổ phách</string>
+    <string name="theme_preset_orange">Cam</string>
+    <string name="theme_preset_cyan">Xanh lơ</string>
+    <string name="theme_preset_green">Xanh lá</string>
+    <string name="theme_preset_blue">Xanh dương</string>
+    <string name="theme_preset_teal">Xanh mòng két</string>
+    <string name="theme_preset_red">Đỏ</string>
+    <string name="theme_preset_pink">Hồng</string>
+    <string name="theme_preset_purple">Tím</string>
+    <string name="theme_preset_sepia">Nâu đỏ</string>
+    <string name="theme_preset_olive">Ô liu</string>
+    <string name="theme_preset_ocean">Đại dương</string>
+    <string name="theme_preset_rose">Hoa hồng</string>
+    <string name="theme_preset_lavender">Oải hương</string>
+    <string name="theme_preset_paper">Giấy</string>
+    <string name="theme_preset_moss">Rêu</string>
+    <string name="theme_preset_slate">Đá phiến</string>
+    <string name="theme_preset_wisteria">Tử đằng</string>
+    <string name="theme_preset_sand">Cát</string>
+    <string name="theme_preset_monochrome">Đơn sắc</string>
+    <string name="settings_section_language">Ngôn ngữ</string>
+    <string name="setting_language">Ngôn ngữ ứng dụng</string>
+    <string name="language_system">Mặc định hệ thống</string>
+    <string name="settings_section_about">Giới thiệu</string>
+    <string name="setting_about">Giới thiệu Material Gallery</string>
+    <!-- About screen. -->
+    <string name="screen_about">Giới thiệu</string>
+    <string name="screen_licenses">Giấy phép</string>
+    <string name="about_version">Phiên bản %1$s</string>
+    <string name="about_tagline">Thư viện ảnh riêng tư, ngoại tuyến cho ảnh của bạn.</string>
+    <string name="about_privacy_section">Quyền riêng tư</string>
+    <string name="about_privacy">Chính sách quyền riêng tư</string>
+    <string name="about_privacy_desc">Cách Material Gallery xử lý dữ liệu của bạn</string>
+    <string name="privacy_title">Chính sách quyền riêng tư</string>
+    <string name="privacy_body">Material Gallery hoạt động hoàn toàn ngoại tuyến. Ứng dụng không yêu cầu quyền internet, không có quyền truy cập mạng và không chứa phân tích, quảng cáo, trình theo dõi hay tài khoản.\n\nỨng dụng chỉ đọc. Ứng dụng yêu cầu quyền truy cập ảnh trên thiết bị này chỉ để hiển thị và không bao giờ chỉnh sửa, di chuyển hay xóa chúng. Mục yêu thích, cài đặt và lựa chọn ngôn ngữ của bạn được lưu trên thiết bị này trong lưu trữ riêng của ứng dụng.\n\nẢnh chỉ được chia sẻ khi bạn chọn chia sẻ, thông qua ứng dụng bạn chọn. Không có gì được tải lên hoặc đồng bộ hóa.</string>
+    <string name="about_source">Mã nguồn</string>
+    <string name="about_source_desc">Xem Material Gallery trên GitHub</string>
+    <string name="about_licenses">Giấy phép</string>
+    <string name="about_licenses_desc">Giấy phép mã nguồn mở và thông báo bên thứ ba</string>
+    <string name="about_support">Hỗ trợ</string>
+    <string name="about_support_issue">Báo cáo sự cố</string>
+    <string name="about_support_issue_desc">Mở issue trên GitHub</string>
+    <string name="about_more_apps">Thêm ứng dụng Material</string>
+    <string name="about_more_apps_desc">Xem thêm các ứng dụng mã nguồn mở theo phong cách Material.</string>
+    <string name="about_contact">Liên hệ</string>
+    <string name="contact_github">GitHub</string>
+    <string name="contact_email">Email</string>
+    <string name="about_app_license">Giấy phép ứng dụng</string>
+    <!-- Licenses screen. -->
+    <string name="licenses_empty">Không tìm thấy tệp giấy phép nào.</string>
+    <string name="license_view">Xem giấy phép</string>
+    <string name="license_unavailable">Không có nội dung giấy phép.</string>
+</resources>

@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Material Gallery</string>
+    <!-- App chrome and navigation. -->
+    <string name="tab_photos">Foto</string>
+    <string name="tab_albums">Album</string>
+    <string name="tab_favorites">Favorit</string>
+    <string name="tab_settings">Setelan</string>
+    <string name="nav_back">Kembali</string>
+    <string name="action_retry">Coba lagi</string>
+    <string name="action_close">Tutup</string>
+    <!-- Photo access permission. -->
+    <string name="permission_title">Izin akses foto diperlukan</string>
+    <string name="permission_body">Material Gallery memerlukan akses baca untuk menampilkan foto di perangkat ini. Aplikasi ini berfungsi offline dan tidak pernah mengubah, mengunggah, atau menghapus foto Anda.</string>
+    <string name="permission_allow">Izinkan akses</string>
+    <string name="permission_open_settings">Buka setelan</string>
+    <string name="permission_privacy_note">Foto Anda tetap di perangkat ini. Tidak ada yang dikirim ke mana pun.</string>
+    <string name="permission_partial_banner">Hanya menampilkan foto yang Anda pilih.</string>
+    <string name="permission_manage">Kelola pilihan</string>
+    <!-- Photos timeline grid. -->
+    <string name="photos_empty_title">Belum ada foto</string>
+    <string name="photos_empty_body">Foto di perangkat ini akan muncul di sini.</string>
+    <string name="photos_load_error_title">Tidak dapat memuat foto Anda</string>
+    <string name="photos_load_error_body">Terjadi kesalahan saat membaca foto di perangkat ini. Coba lagi.</string>
+    <string name="photo_content_description">Foto, %1$s</string>
+    <string name="photos_loading">Memuat foto</string>
+    <string name="month_unknown">Tanggal tidak diketahui</string>
+    <!-- Photo viewer. -->
+    <string name="viewer_action_favorite">Tambahkan ke favorit</string>
+    <string name="viewer_action_unfavorite">Hapus dari favorit</string>
+    <string name="viewer_action_info">Detail foto</string>
+    <string name="viewer_action_share">Bagikan foto</string>
+    <string name="viewer_load_error">Tidak dapat membuka foto ini</string>
+    <string name="viewer_loading">Memuat foto</string>
+    <string name="viewer_share_chooser">Bagikan foto</string>
+    <string name="viewer_info_title">Detail</string>
+    <string name="viewer_info_album">Album</string>
+    <string name="viewer_info_date">Tanggal diambil</string>
+    <string name="viewer_info_dimensions">Dimensi</string>
+    <string name="viewer_info_size">Ukuran</string>
+    <string name="viewer_info_type">Jenis</string>
+    <string name="viewer_date_unknown">Tanggal tidak diketahui</string>
+    <string name="viewer_unavailable">Foto ini sudah tidak tersedia.</string>
+    <!-- Albums. -->
+    <string name="albums_empty_title">Belum ada album</string>
+    <string name="albums_empty_body">Album muncul di sini saat ada foto di perangkat ini.</string>
+    <string name="album_unknown_name">Album tidak diketahui</string>
+    <string name="album_not_found">Album ini sudah tidak tersedia.</string>
+    <string name="albums_select_hint">Pilih album untuk melihat fotonya.</string>
+    <plurals name="album_photo_count">
+        <item quantity="other">%1$d foto</item>
+    </plurals>
+    <!-- Favorites. -->
+    <string name="favorites_empty_title">Belum ada favorit</string>
+    <string name="favorites_empty_body">Ketuk ikon hati pada foto untuk menambahkannya di sini.</string>
+    <!-- Settings screen. -->
+    <string name="settings_section_appearance">Tampilan</string>
+    <string name="setting_dark_mode">Tema gelap</string>
+    <string name="dark_system">Bawaan sistem</string>
+    <string name="dark_light">Terang</string>
+    <string name="dark_dark">Gelap</string>
+    <string name="setting_dynamic_color">Warna dinamis</string>
+    <string name="setting_dynamic_color_desc">Gunakan warna dari wallpaper Anda.</string>
+    <string name="setting_dynamic_color_unavailable">Memerlukan Android 12 atau yang lebih baru</string>
+    <string name="setting_theme_color">Warna tema</string>
+    <string name="setting_theme_color_desc">Digunakan saat warna dinamis nonaktif.</string>
+    <string name="setting_theme_color_disabled">Nonaktifkan warna dinamis untuk memilih warna.</string>
+    <string name="theme_custom">Kustom</string>
+    <string name="theme_preset_lime">Hijau limau</string>
+    <string name="theme_preset_yellow">Kuning</string>
+    <string name="theme_preset_amber">Ambar</string>
+    <string name="theme_preset_orange">Jingga</string>
+    <string name="theme_preset_cyan">Sian</string>
+    <string name="theme_preset_green">Hijau</string>
+    <string name="theme_preset_blue">Biru</string>
+    <string name="theme_preset_teal">Hijau kebiruan</string>
+    <string name="theme_preset_red">Merah</string>
+    <string name="theme_preset_pink">Merah muda</string>
+    <string name="theme_preset_purple">Ungu</string>
+    <string name="theme_preset_sepia">Sepia</string>
+    <string name="theme_preset_olive">Zaitun</string>
+    <string name="theme_preset_ocean">Samudra</string>
+    <string name="theme_preset_rose">Mawar</string>
+    <string name="theme_preset_lavender">Lavender</string>
+    <string name="theme_preset_paper">Kertas</string>
+    <string name="theme_preset_moss">Lumut</string>
+    <string name="theme_preset_slate">Batu tulis</string>
+    <string name="theme_preset_wisteria">Wisteria</string>
+    <string name="theme_preset_sand">Pasir</string>
+    <string name="theme_preset_monochrome">Monokrom</string>
+    <string name="settings_section_language">Bahasa</string>
+    <string name="setting_language">Bahasa aplikasi</string>
+    <string name="language_system">Default sistem</string>
+    <string name="settings_section_about">Tentang</string>
+    <string name="setting_about">Tentang Material Gallery</string>
+    <!-- About screen. -->
+    <string name="screen_about">Tentang</string>
+    <string name="screen_licenses">Lisensi</string>
+    <string name="about_version">Versi %1$s</string>
+    <string name="about_tagline">Galeri pribadi yang offline untuk foto Anda.</string>
+    <string name="about_privacy_section">Privasi</string>
+    <string name="about_privacy">Kebijakan privasi</string>
+    <string name="about_privacy_desc">Cara Material Gallery menangani data Anda</string>
+    <string name="privacy_title">Kebijakan privasi</string>
+    <string name="privacy_body">Material Gallery berfungsi sepenuhnya secara offline. Aplikasi ini tidak meminta izin internet, tidak memiliki akses jaringan, dan tidak berisi analitik, iklan, pelacak, atau akun.\n\nAplikasi ini hanya-baca. Aplikasi meminta akses ke foto di perangkat ini hanya untuk menampilkannya, dan tidak pernah mengedit, memindahkan, atau menghapusnya. Favorit, setelan, dan pilihan bahasa Anda tetap berada di perangkat ini dalam penyimpanan privat aplikasi.\n\nFoto hanya dibagikan saat Anda memilih untuk membagikannya, melalui aplikasi yang Anda pilih. Tidak ada yang diunggah atau disinkronkan.</string>
+    <string name="about_source">Kode sumber</string>
+    <string name="about_source_desc">Lihat Material Gallery di GitHub</string>
+    <string name="about_licenses">Lisensi</string>
+    <string name="about_licenses_desc">Lisensi sumber terbuka dan pemberitahuan pihak ketiga</string>
+    <string name="about_support">Dukungan</string>
+    <string name="about_support_issue">Laporkan masalah</string>
+    <string name="about_support_issue_desc">Buka issue di GitHub</string>
+    <string name="about_more_apps">Aplikasi Material Lainnya</string>
+    <string name="about_more_apps_desc">Lihat lebih banyak aplikasi sumber terbuka bertema Material.</string>
+    <string name="about_contact">Kontak</string>
+    <string name="contact_github">GitHub</string>
+    <string name="contact_email">Email</string>
+    <string name="about_app_license">Lisensi aplikasi</string>
+    <!-- Licenses screen. -->
+    <string name="licenses_empty">Tidak ada file lisensi ditemukan.</string>
+    <string name="license_view">Lihat lisensi</string>
+    <string name="license_unavailable">Teks lisensi tidak tersedia.</string>
+</resources>

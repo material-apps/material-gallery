@@ -1,0 +1,9 @@
+Material Gallery 1.0.0
+
+First release: a small, private, offline gallery for your photos with Material 3 Expressive.
+
+- Timeline grid with month headers
+- Albums with album detail, and local favorites
+- Viewer with pinch/double-tap zoom, swipe, favorite, single-photo share, and details
+- Settings with dark theme, Dynamic Color on Android 12+, 22 theme colors, and 20 languages
+- Read-only and zero-network: no internet permission, accounts, ads, analytics, tracking, or cloud sync

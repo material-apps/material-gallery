@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Material Gallery</string>
+    <!-- App chrome and navigation. -->
+    <string name="tab_photos">Foto\'s</string>
+    <string name="tab_albums">Albums</string>
+    <string name="tab_favorites">Favorieten</string>
+    <string name="tab_settings">Instellingen</string>
+    <string name="nav_back">Terug</string>
+    <string name="action_retry">Opnieuw proberen</string>
+    <string name="action_close">Sluiten</string>
+    <!-- Photo access permission. -->
+    <string name="permission_title">Fototoegang vereist</string>
+    <string name="permission_body">Material Gallery heeft leestoegang nodig om de foto\'s op dit apparaat te tonen. De app werkt offline en wijzigt, uploadt of verwijdert je foto\'s nooit.</string>
+    <string name="permission_allow">Toegang toestaan</string>
+    <string name="permission_open_settings">Instellingen openen</string>
+    <string name="permission_privacy_note">Je foto\'s blijven op dit apparaat. Er wordt niets verzonden.</string>
+    <string name="permission_partial_banner">Alleen de foto\'s die je hebt geselecteerd worden getoond.</string>
+    <string name="permission_manage">Selectie beheren</string>
+    <!-- Photos timeline grid. -->
+    <string name="photos_empty_title">Nog geen foto\'s</string>
+    <string name="photos_empty_body">Foto\'s op dit apparaat verschijnen hier.</string>
+    <string name="photos_load_error_title">Kan je foto\'s niet laden</string>
+    <string name="photos_load_error_body">Er is iets misgegaan bij het lezen van de foto\'s op dit apparaat. Probeer het opnieuw.</string>
+    <string name="photo_content_description">Foto, %1$s</string>
+    <string name="photos_loading">Foto\'s laden</string>
+    <string name="month_unknown">Onbekende datum</string>
+    <!-- Photo viewer. -->
+    <string name="viewer_action_favorite">Aan favorieten toevoegen</string>
+    <string name="viewer_action_unfavorite">Uit favorieten verwijderen</string>
+    <string name="viewer_action_info">Fotodetails</string>
+    <string name="viewer_action_share">Foto delen</string>
+    <string name="viewer_load_error">Kan deze foto niet openen</string>
+    <string name="viewer_loading">Foto laden</string>
+    <string name="viewer_share_chooser">Foto delen</string>
+    <string name="viewer_info_title">Details</string>
+    <string name="viewer_info_album">Album</string>
+    <string name="viewer_info_date">Datum gemaakt</string>
+    <string name="viewer_info_dimensions">Afmetingen</string>
+    <string name="viewer_info_size">Grootte</string>
+    <string name="viewer_info_type">Type</string>
+    <string name="viewer_date_unknown">Onbekende datum</string>
+    <string name="viewer_unavailable">Deze foto is niet meer beschikbaar.</string>
+    <!-- Albums. -->
+    <string name="albums_empty_title">Nog geen albums</string>
+    <string name="albums_empty_body">Albums verschijnen hier wanneer er foto\'s op dit apparaat staan.</string>
+    <string name="album_unknown_name">Onbekend album</string>
+    <string name="album_not_found">Dit album is niet meer beschikbaar.</string>
+    <string name="albums_select_hint">Kies een album om de foto\'s te bekijken.</string>
+    <plurals name="album_photo_count">
+        <item quantity="one">%1$d foto</item>
+        <item quantity="other">%1$d foto\'s</item>
+    </plurals>
+    <!-- Favorites. -->
+    <string name="favorites_empty_title">Nog geen favorieten</string>
+    <string name="favorites_empty_body">Tik op het hartje bij een foto om deze hier toe te voegen.</string>
+    <!-- Settings screen. -->
+    <string name="settings_section_appearance">Weergave</string>
+    <string name="setting_dark_mode">Donker thema</string>
+    <string name="dark_system">Systeemstandaard</string>
+    <string name="dark_light">Licht</string>
+    <string name="dark_dark">Donker</string>
+    <string name="setting_dynamic_color">Dynamische kleur</string>
+    <string name="setting_dynamic_color_desc">Gebruik kleuren uit je achtergrond.</string>
+    <string name="setting_dynamic_color_unavailable">Vereist Android 12 of nieuwer</string>
+    <string name="setting_theme_color">Themakleur</string>
+    <string name="setting_theme_color_desc">Wordt gebruikt als dynamische kleur uit staat.</string>
+    <string name="setting_theme_color_disabled">Schakel dynamische kleur uit om een kleur te kiezen.</string>
+    <string name="theme_custom">Aangepast</string>
+    <string name="theme_preset_lime">Limoen</string>
+    <string name="theme_preset_yellow">Geel</string>
+    <string name="theme_preset_amber">Amber</string>
+    <string name="theme_preset_orange">Oranje</string>
+    <string name="theme_preset_cyan">Cyaan</string>
+    <string name="theme_preset_green">Groen</string>
+    <string name="theme_preset_blue">Blauw</string>
+    <string name="theme_preset_teal">Blauwgroen</string>
+    <string name="theme_preset_red">Rood</string>
+    <string name="theme_preset_pink">Roze</string>
+    <string name="theme_preset_purple">Paars</string>
+    <string name="theme_preset_sepia">Sepia</string>
+    <string name="theme_preset_olive">Olijf</string>
+    <string name="theme_preset_ocean">Oceaan</string>
+    <string name="theme_preset_rose">Rosé</string>
+    <string name="theme_preset_lavender">Lavendel</string>
+    <string name="theme_preset_paper">Papier</string>
+    <string name="theme_preset_moss">Mos</string>
+    <string name="theme_preset_slate">Leisteen</string>
+    <string name="theme_preset_wisteria">Blauweregen</string>
+    <string name="theme_preset_sand">Zand</string>
+    <string name="theme_preset_monochrome">Monochroom</string>
+    <string name="settings_section_language">Taal</string>
+    <string name="setting_language">App-taal</string>
+    <string name="language_system">Systeemstandaard</string>
+    <string name="settings_section_about">Over</string>
+    <string name="setting_about">Over Material Gallery</string>
+    <!-- About screen. -->
+    <string name="screen_about">Over</string>
+    <string name="screen_licenses">Licenties</string>
+    <string name="about_version">Versie %1$s</string>
+    <string name="about_tagline">Een privé offline galerij voor je foto\'s.</string>
+    <string name="about_privacy_section">Privacy</string>
+    <string name="about_privacy">Privacybeleid</string>
+    <string name="about_privacy_desc">Hoe Material Gallery met je gegevens omgaat</string>
+    <string name="privacy_title">Privacybeleid</string>
+    <string name="privacy_body">Material Gallery werkt volledig offline. De app vraagt geen internettoestemming aan, heeft geen netwerktoegang en bevat geen analyses, advertenties, trackers of accounts.\n\nDe app is alleen-lezen. Vraagt alleen toegang tot de foto\'s op dit apparaat om ze te tonen en bewerkt, verplaatst of verwijdert ze nooit. Je favorieten, instellingen en taalkeuze blijven op dit apparaat in de privéopslag van de app.\n\nEen foto wordt alleen gedeeld wanneer je ervoor kiest deze te delen, via de app die je kiest. Er wordt niets geüpload of gesynchroniseerd.</string>
+    <string name="about_source">Broncode</string>
+    <string name="about_source_desc">Material Gallery bekijken op GitHub</string>
+    <string name="about_licenses">Licenties</string>
+    <string name="about_licenses_desc">Opensourcelicenties en meldingen van derden</string>
+    <string name="about_support">Ondersteuning</string>
+    <string name="about_support_issue">Een probleem melden</string>
+    <string name="about_support_issue_desc">Een issue openen op GitHub</string>
+    <string name="about_more_apps">Meer Material Apps</string>
+    <string name="about_more_apps_desc">Bekijk meer opensource-apps met een Material-ontwerp.</string>
+    <string name="about_contact">Contact</string>
+    <string name="contact_github">GitHub</string>
+    <string name="contact_email">E-mail</string>
+    <string name="about_app_license">App-licentie</string>
+    <!-- Licenses screen. -->
+    <string name="licenses_empty">Geen licentiebestanden gevonden.</string>
+    <string name="license_view">Licentie bekijken</string>
+    <string name="license_unavailable">Licentietekst niet beschikbaar.</string>
+</resources>

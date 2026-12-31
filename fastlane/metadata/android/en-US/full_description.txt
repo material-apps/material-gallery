@@ -1,0 +1,20 @@
+Material Gallery is a private, offline photo browser for Android, built with Material 3 Expressive.
+
+Browse your photos on a timeline grouped under localized month headers, flip through albums, and mark favorites. Tap a photo to open the viewer: swipe between photos, pinch or double-tap to zoom, toggle favorite, share a single photo through the app you choose, and open details with the file name, album, date, dimensions, size, and type. On tablets and foldables, Albums uses a two-pane layout so the list stays beside the selected album.
+
+Make it yours: Material 3 Expressive with Dynamic Color on Android 12+, 22 theme colors, dark theme, and 20 languages.
+
+Everything stays on your device. There are no accounts, ads, analytics, tracking, cloud sync, or internet permission. Material Gallery is read-only: it requests only read access to your photos (READ_MEDIA_IMAGES on Android 13+, full or selected photo access on Android 14+, and legacy storage read access on Android 8–12) and never edits, moves, or deletes them. Favorites and settings are stored locally.
+
+Features:
+
+- Material 3 Expressive design with Dynamic Color and 22 theme colors
+- Timeline grid with month headers, albums with album detail and a two-pane layout on tablets/foldables, and local favorites
+- Viewer with zoom and swipe, favorite toggle, single-photo share, and details
+- Light, dark, or system theme
+- 20 languages
+- No internet permission, accounts, ads, analytics, tracking, or cloud sync
+- Read-only: never edits, moves, or deletes your photos
+- Open source under the GPL-3.0 license
+
+For Android 8.0 and newer.

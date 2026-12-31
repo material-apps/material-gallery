@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Material Gallery</string>
+    <!-- App chrome and navigation. -->
+    <string name="tab_photos">تصاویر</string>
+    <string name="tab_albums">البمز</string>
+    <string name="tab_favorites">پسندیدہ</string>
+    <string name="tab_settings">سیٹنگز</string>
+    <string name="nav_back">واپس</string>
+    <string name="action_retry">دوبارہ کوشش کریں</string>
+    <string name="action_close">بند کریں</string>
+    <!-- Photo access permission. -->
+    <string name="permission_title">تصاویر تک رسائی درکار ہے</string>
+    <string name="permission_body">اس ڈیوائس کی تصاویر دکھانے کے لیے Material Gallery کو پڑھنے کی رسائی درکار ہے۔ یہ آف لائن کام کرتی ہے اور آپ کی تصاویر کو کبھی تبدیل، اپ لوڈ یا حذف نہیں کرتی۔</string>
+    <string name="permission_allow">رسائی دیں</string>
+    <string name="permission_open_settings">سیٹنگز کھولیں</string>
+    <string name="permission_privacy_note">آپ کی تصاویر اسی ڈیوائس پر رہتی ہیں۔ کچھ بھی کہیں نہیں بھیجا جاتا۔</string>
+    <string name="permission_partial_banner">صرف وہی تصاویر دکھائی جا رہی ہیں جو آپ نے منتخب کیں۔</string>
+    <string name="permission_manage">انتخاب کا انتظام کریں</string>
+    <!-- Photos timeline grid. -->
+    <string name="photos_empty_title">ابھی کوئی تصویر نہیں</string>
+    <string name="photos_empty_body">اس ڈیوائس کی تصاویر یہاں دکھائی دیں گی۔</string>
+    <string name="photos_load_error_title">آپ کی تصاویر لوڈ نہیں ہو سکیں</string>
+    <string name="photos_load_error_body">اس ڈیوائس کی تصاویر پڑھنے میں کچھ غلط ہو گیا۔ دوبارہ کوشش کریں۔</string>
+    <string name="photo_content_description">تصویر، %1$s</string>
+    <string name="photos_loading">تصاویر لوڈ ہو رہی ہیں</string>
+    <string name="month_unknown">نامعلوم تاریخ</string>
+    <!-- Photo viewer. -->
+    <string name="viewer_action_favorite">پسندیدہ میں شامل کریں</string>
+    <string name="viewer_action_unfavorite">پسندیدہ سے ہٹائیں</string>
+    <string name="viewer_action_info">تصویر کی تفصیلات</string>
+    <string name="viewer_action_share">تصویر شیئر کریں</string>
+    <string name="viewer_load_error">یہ تصویر کھولی نہیں جا سکی</string>
+    <string name="viewer_loading">تصویر لوڈ ہو رہی ہے</string>
+    <string name="viewer_share_chooser">تصویر شیئر کریں</string>
+    <string name="viewer_info_title">تفصیلات</string>
+    <string name="viewer_info_album">البم</string>
+    <string name="viewer_info_date">تصویر لینے کی تاریخ</string>
+    <string name="viewer_info_dimensions">طول و عرض</string>
+    <string name="viewer_info_size">سائز</string>
+    <string name="viewer_info_type">قسم</string>
+    <string name="viewer_date_unknown">نامعلوم تاریخ</string>
+    <string name="viewer_unavailable">یہ تصویر اب دستیاب نہیں۔</string>
+    <!-- Albums. -->
+    <string name="albums_empty_title">ابھی کوئی البم نہیں</string>
+    <string name="albums_empty_body">جب اس ڈیوائس پر تصاویر ہوں گی تو البمز یہاں دکھائی دیں گے۔</string>
+    <string name="album_unknown_name">نامعلوم البم</string>
+    <string name="album_not_found">یہ البم اب دستیاب نہیں۔</string>
+    <string name="albums_select_hint">اس کی تصاویر دیکھنے کے لیے کوئی البم منتخب کریں۔</string>
+    <plurals name="album_photo_count">
+        <item quantity="one">%1$d تصویر</item>
+        <item quantity="other">%1$d تصاویر</item>
+    </plurals>
+    <!-- Favorites. -->
+    <string name="favorites_empty_title">ابھی کوئی پسندیدہ نہیں</string>
+    <string name="favorites_empty_body">کسی تصویر پر دل ٹیپ کر کے اسے یہاں شامل کریں۔</string>
+    <!-- Settings screen. -->
+    <string name="settings_section_appearance">ظاہری شکل</string>
+    <string name="setting_dark_mode">ڈارک تھیم</string>
+    <string name="dark_system">سسٹم ڈیفالٹ</string>
+    <string name="dark_light">ہلکا</string>
+    <string name="dark_dark">گہرا</string>
+    <string name="setting_dynamic_color">متحرک رنگ</string>
+    <string name="setting_dynamic_color_desc">وال پیپر کے رنگ استعمال کریں۔</string>
+    <string name="setting_dynamic_color_unavailable">Android 12 یا اس سے نیا ورژن درکار ہے</string>
+    <string name="setting_theme_color">تھیم کا رنگ</string>
+    <string name="setting_theme_color_desc">متحرک رنگ بند ہونے پر استعمال ہوتا ہے۔</string>
+    <string name="setting_theme_color_disabled">رنگ منتخب کرنے کے لیے متحرک رنگ بند کریں۔</string>
+    <string name="theme_custom">حسب ضرورت</string>
+    <string name="theme_preset_lime">لیموں</string>
+    <string name="theme_preset_yellow">پیلا</string>
+    <string name="theme_preset_amber">عنبر</string>
+    <string name="theme_preset_orange">نارنجی</string>
+    <string name="theme_preset_cyan">سایان</string>
+    <string name="theme_preset_green">سبز</string>
+    <string name="theme_preset_blue">نیلا</string>
+    <string name="theme_preset_teal">ٹیل</string>
+    <string name="theme_preset_red">سرخ</string>
+    <string name="theme_preset_pink">گلابی</string>
+    <string name="theme_preset_purple">جامنی</string>
+    <string name="theme_preset_sepia">سیپیا</string>
+    <string name="theme_preset_olive">زیتونی</string>
+    <string name="theme_preset_ocean">سمندر</string>
+    <string name="theme_preset_rose">گلاب</string>
+    <string name="theme_preset_lavender">لیوینڈر</string>
+    <string name="theme_preset_paper">کاغذ</string>
+    <string name="theme_preset_moss">کائی</string>
+    <string name="theme_preset_slate">سلیٹ</string>
+    <string name="theme_preset_wisteria">ویسٹیریا</string>
+    <string name="theme_preset_sand">ریت</string>
+    <string name="theme_preset_monochrome">یک رنگ</string>
+    <string name="settings_section_language">زبان</string>
+    <string name="setting_language">ایپ کی زبان</string>
+    <string name="language_system">سسٹم ڈیفالٹ</string>
+    <string name="settings_section_about">بارے میں</string>
+    <string name="setting_about">Material Gallery کے بارے میں</string>
+    <!-- About screen. -->
+    <string name="screen_about">بارے میں</string>
+    <string name="screen_licenses">لائسنس</string>
+    <string name="about_version">ورژن %1$s</string>
+    <string name="about_tagline">آپ کی تصاویر کے لیے ایک نجی، آف لائن گیلری۔</string>
+    <string name="about_privacy_section">رازداری</string>
+    <string name="about_privacy">رازداری کی پالیسی</string>
+    <string name="about_privacy_desc">Material Gallery آپ کے ڈیٹا کو کیسے سنبھالتا ہے</string>
+    <string name="privacy_title">رازداری کی پالیسی</string>
+    <string name="privacy_body">Material Gallery مکمل طور پر آف لائن کام کرتی ہے۔ یہ انٹرنیٹ کی اجازت نہیں مانگتی، اس کی نیٹ ورک تک رسائی نہیں ہے، اور اس میں کوئی اینالیٹکس، اشتہارات، ٹریکرز یا اکاؤنٹس نہیں ہیں۔\n\nایپ صرف پڑھنے کے لیے ہے۔ یہ اس ڈیوائس کی تصاویر کو صرف دکھانے کے لیے ان تک رسائی مانگتی ہے، اور انہیں کبھی تبدیل، منتقل یا حذف نہیں کرتی۔ آپ کے پسندیدہ، سیٹنگز اور زبان کا انتخاب اسی ڈیوائس پر ایپ کی نجی اسٹوریج میں رہتے ہیں۔\n\nکوئی تصویر صرف اس وقت شیئر ہوتی ہے جب آپ اسے شیئر کرنا منتخب کریں، اس ایپ کے ذریعے جو آپ چنیں۔ کچھ بھی اپ لوڈ یا سنک نہیں کیا جاتا۔</string>
+    <string name="about_source">سورس کوڈ</string>
+    <string name="about_source_desc">GitHub پر Material Gallery دیکھیں</string>
+    <string name="about_licenses">لائسنس</string>
+    <string name="about_licenses_desc">اوپن سورس لائسنس اور فریق ثالث کے نوٹس</string>
+    <string name="about_support">مدد</string>
+    <string name="about_support_issue">مسئلہ رپورٹ کریں</string>
+    <string name="about_support_issue_desc">GitHub پر issue کھولیں</string>
+    <string name="about_more_apps">مزید Material ایپس</string>
+    <string name="about_more_apps_desc">Material طرز کی مزید اوپن سورس ایپس دیکھیں۔</string>
+    <string name="about_contact">رابطہ</string>
+    <string name="contact_github">GitHub</string>
+    <string name="contact_email">ای میل</string>
+    <string name="about_app_license">ایپ لائسنس</string>
+    <!-- Licenses screen. -->
+    <string name="licenses_empty">کوئی لائسنس فائل نہیں ملی۔</string>
+    <string name="license_view">لائسنس دیکھیں</string>
+    <string name="license_unavailable">لائسنس کا متن دستیاب نہیں۔</string>
+</resources>

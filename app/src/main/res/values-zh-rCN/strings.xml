@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Material Gallery</string>
+    <!-- App chrome and navigation. -->
+    <string name="tab_photos">照片</string>
+    <string name="tab_albums">相册</string>
+    <string name="tab_favorites">收藏</string>
+    <string name="tab_settings">设置</string>
+    <string name="nav_back">返回</string>
+    <string name="action_retry">重试</string>
+    <string name="action_close">关闭</string>
+    <!-- Photo access permission. -->
+    <string name="permission_title">需要照片访问权限</string>
+    <string name="permission_body">Material Gallery 需要读取权限才能显示此设备上的照片。它可离线使用，绝不会更改、上传或删除你的照片。</string>
+    <string name="permission_allow">允许访问</string>
+    <string name="permission_open_settings">打开设置</string>
+    <string name="permission_privacy_note">你的照片保留在此设备上。不会发送到任何地方。</string>
+    <string name="permission_partial_banner">仅显示你选择的照片。</string>
+    <string name="permission_manage">管理选择</string>
+    <!-- Photos timeline grid. -->
+    <string name="photos_empty_title">暂无照片</string>
+    <string name="photos_empty_body">此设备上的照片将显示在这里。</string>
+    <string name="photos_load_error_title">无法加载你的照片</string>
+    <string name="photos_load_error_body">读取此设备的照片时出错。请重试。</string>
+    <string name="photo_content_description">照片，%1$s</string>
+    <string name="photos_loading">正在加载照片</string>
+    <string name="month_unknown">未知日期</string>
+    <!-- Photo viewer. -->
+    <string name="viewer_action_favorite">添加到收藏</string>
+    <string name="viewer_action_unfavorite">从收藏中移除</string>
+    <string name="viewer_action_info">照片详情</string>
+    <string name="viewer_action_share">分享照片</string>
+    <string name="viewer_load_error">无法打开此照片</string>
+    <string name="viewer_loading">正在加载照片</string>
+    <string name="viewer_share_chooser">分享照片</string>
+    <string name="viewer_info_title">详情</string>
+    <string name="viewer_info_album">相册</string>
+    <string name="viewer_info_date">拍摄日期</string>
+    <string name="viewer_info_dimensions">尺寸</string>
+    <string name="viewer_info_size">大小</string>
+    <string name="viewer_info_type">类型</string>
+    <string name="viewer_date_unknown">未知日期</string>
+    <string name="viewer_unavailable">此照片已不再可用。</string>
+    <!-- Albums. -->
+    <string name="albums_empty_title">暂无相册</string>
+    <string name="albums_empty_body">当此设备上有照片时，相册会显示在这里。</string>
+    <string name="album_unknown_name">未知相册</string>
+    <string name="album_not_found">此相册已不再可用。</string>
+    <string name="albums_select_hint">选择一个相册以查看其照片。</string>
+    <plurals name="album_photo_count">
+        <item quantity="other">%1$d 张照片</item>
+    </plurals>
+    <!-- Favorites. -->
+    <string name="favorites_empty_title">暂无收藏</string>
+    <string name="favorites_empty_body">点按照片上的爱心即可将其添加到这里。</string>
+    <!-- Settings screen. -->
+    <string name="settings_section_appearance">外观</string>
+    <string name="setting_dark_mode">深色主题</string>
+    <string name="dark_system">跟随系统</string>
+    <string name="dark_light">浅色</string>
+    <string name="dark_dark">深色</string>
+    <string name="setting_dynamic_color">动态取色</string>
+    <string name="setting_dynamic_color_desc">使用壁纸中的颜色。</string>
+    <string name="setting_dynamic_color_unavailable">需要 Android 12 或更高版本</string>
+    <string name="setting_theme_color">主题色</string>
+    <string name="setting_theme_color_desc">关闭动态取色时使用。</string>
+    <string name="setting_theme_color_disabled">关闭动态取色以选择颜色。</string>
+    <string name="theme_custom">自定义</string>
+    <string name="theme_preset_lime">青柠</string>
+    <string name="theme_preset_yellow">黄色</string>
+    <string name="theme_preset_amber">琥珀色</string>
+    <string name="theme_preset_orange">橙色</string>
+    <string name="theme_preset_cyan">青色</string>
+    <string name="theme_preset_green">绿色</string>
+    <string name="theme_preset_blue">蓝色</string>
+    <string name="theme_preset_teal">蓝绿</string>
+    <string name="theme_preset_red">红色</string>
+    <string name="theme_preset_pink">粉色</string>
+    <string name="theme_preset_purple">紫色</string>
+    <string name="theme_preset_sepia">棕褐</string>
+    <string name="theme_preset_olive">橄榄</string>
+    <string name="theme_preset_ocean">海洋</string>
+    <string name="theme_preset_rose">玫瑰</string>
+    <string name="theme_preset_lavender">薰衣草</string>
+    <string name="theme_preset_paper">纸张</string>
+    <string name="theme_preset_moss">苔藓</string>
+    <string name="theme_preset_slate">石板</string>
+    <string name="theme_preset_wisteria">紫藤</string>
+    <string name="theme_preset_sand">沙色</string>
+    <string name="theme_preset_monochrome">单色</string>
+    <string name="settings_section_language">语言</string>
+    <string name="setting_language">应用语言</string>
+    <string name="language_system">跟随系统</string>
+    <string name="settings_section_about">关于</string>
+    <string name="setting_about">关于 Material Gallery</string>
+    <!-- About screen. -->
+    <string name="screen_about">关于</string>
+    <string name="screen_licenses">许可证</string>
+    <string name="about_version">版本 %1$s</string>
+    <string name="about_tagline">一个私密、离线的照片相册。</string>
+    <string name="about_privacy_section">隐私</string>
+    <string name="about_privacy">隐私政策</string>
+    <string name="about_privacy_desc">Material Gallery 如何处理你的数据</string>
+    <string name="privacy_title">隐私政策</string>
+    <string name="privacy_body">Material Gallery 完全离线运行。它不请求互联网权限，没有网络访问，也不包含分析、广告、跟踪器或账户。\n\n该应用为只读。它请求访问此设备上的照片仅用于显示，绝不会编辑、移动或删除它们。你的收藏、设置和语言选择保存在此设备上的应用私有存储中。\n\n只有当你选择分享并指定应用时，照片才会被分享。不会上传或同步任何内容。</string>
+    <string name="about_source">源代码</string>
+    <string name="about_source_desc">在 GitHub 上查看 Material Gallery</string>
+    <string name="about_licenses">许可证</string>
+    <string name="about_licenses_desc">开源许可证和第三方声明</string>
+    <string name="about_support">支持</string>
+    <string name="about_support_issue">报告问题</string>
+    <string name="about_support_issue_desc">在 GitHub 上提交 Issue</string>
+    <string name="about_more_apps">更多 Material Apps</string>
+    <string name="about_more_apps_desc">查看更多 Material 风格的开源应用。</string>
+    <string name="about_contact">联系</string>
+    <string name="contact_github">GitHub</string>
+    <string name="contact_email">电子邮件</string>
+    <string name="about_app_license">应用许可证</string>
+    <!-- Licenses screen. -->
+    <string name="licenses_empty">未找到许可证文件。</string>
+    <string name="license_view">查看许可证</string>
+    <string name="license_unavailable">许可证文本不可用。</string>
+</resources>

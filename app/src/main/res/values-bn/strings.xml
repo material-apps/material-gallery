@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Material Gallery</string>
+    <!-- App chrome and navigation. -->
+    <string name="tab_photos">ছবি</string>
+    <string name="tab_albums">অ্যালবাম</string>
+    <string name="tab_favorites">পছন্দের</string>
+    <string name="tab_settings">সেটিংস</string>
+    <string name="nav_back">ফিরে যান</string>
+    <string name="action_retry">আবার চেষ্টা করুন</string>
+    <string name="action_close">বন্ধ করুন</string>
+    <!-- Photo access permission. -->
+    <string name="permission_title">ছবির অ্যাক্সেস প্রয়োজন</string>
+    <string name="permission_body">এই ডিভাইসের ছবি দেখাতে Material Gallery-এর পড়ার অনুমতি দরকার। এটি অফলাইনে কাজ করে এবং কখনও আপনার ছবি পরিবর্তন, আপলোড বা মুছে ফেলে না।</string>
+    <string name="permission_allow">অ্যাক্সেস দিন</string>
+    <string name="permission_open_settings">সেটিংস খুলুন</string>
+    <string name="permission_privacy_note">আপনার ছবি এই ডিভাইসেই থাকে। কিছুই কোথাও পাঠানো হয় না।</string>
+    <string name="permission_partial_banner">শুধু আপনার বাছাই করা ছবিগুলো দেখানো হচ্ছে।</string>
+    <string name="permission_manage">বাছাই পরিচালনা করুন</string>
+    <!-- Photos timeline grid. -->
+    <string name="photos_empty_title">এখনও কোনো ছবি নেই</string>
+    <string name="photos_empty_body">এই ডিভাইসের ছবি এখানে দেখা যাবে।</string>
+    <string name="photos_load_error_title">আপনার ছবি লোড করা যায়নি</string>
+    <string name="photos_load_error_body">এই ডিভাইসের ছবি পড়তে গিয়ে কিছু ভুল হয়েছে। আবার চেষ্টা করুন।</string>
+    <string name="photo_content_description">ছবি, %1$s</string>
+    <string name="photos_loading">ছবি লোড হচ্ছে</string>
+    <string name="month_unknown">অজানা তারিখ</string>
+    <!-- Photo viewer. -->
+    <string name="viewer_action_favorite">পছন্দের তালিকায় যোগ করুন</string>
+    <string name="viewer_action_unfavorite">পছন্দের তালিকা থেকে সরান</string>
+    <string name="viewer_action_info">ছবির বিবরণ</string>
+    <string name="viewer_action_share">ছবি শেয়ার করুন</string>
+    <string name="viewer_load_error">এই ছবিটি খোলা যায়নি</string>
+    <string name="viewer_loading">ছবি লোড হচ্ছে</string>
+    <string name="viewer_share_chooser">ছবি শেয়ার করুন</string>
+    <string name="viewer_info_title">বিবরণ</string>
+    <string name="viewer_info_album">অ্যালবাম</string>
+    <string name="viewer_info_date">তোলার তারিখ</string>
+    <string name="viewer_info_dimensions">মাত্রা</string>
+    <string name="viewer_info_size">আকার</string>
+    <string name="viewer_info_type">ধরন</string>
+    <string name="viewer_date_unknown">অজানা তারিখ</string>
+    <string name="viewer_unavailable">এই ছবিটি আর উপলভ্য নয়।</string>
+    <!-- Albums. -->
+    <string name="albums_empty_title">এখনও কোনো অ্যালবাম নেই</string>
+    <string name="albums_empty_body">এই ডিভাইসে ছবি থাকলে অ্যালবাম এখানে দেখা যাবে।</string>
+    <string name="album_unknown_name">অজানা অ্যালবাম</string>
+    <string name="album_not_found">এই অ্যালবামটি আর উপলভ্য নয়।</string>
+    <string name="albums_select_hint">এর ছবিগুলি দেখতে একটি অ্যালবাম বেছে নিন।</string>
+    <plurals name="album_photo_count">
+        <item quantity="one">%1$dটি ছবি</item>
+        <item quantity="other">%1$dটি ছবি</item>
+    </plurals>
+    <!-- Favorites. -->
+    <string name="favorites_empty_title">এখনও কোনো পছন্দের নেই</string>
+    <string name="favorites_empty_body">কোনো ছবির হৃদয়ে ট্যাপ করে এটি এখানে যোগ করুন।</string>
+    <!-- Settings screen. -->
+    <string name="settings_section_appearance">চেহারা</string>
+    <string name="setting_dark_mode">ডার্ক থিম</string>
+    <string name="dark_system">সিস্টেম ডিফল্ট</string>
+    <string name="dark_light">হালকা</string>
+    <string name="dark_dark">গাঢ়</string>
+    <string name="setting_dynamic_color">ডায়নামিক রঙ</string>
+    <string name="setting_dynamic_color_desc">ওয়ালপেপারের রঙ ব্যবহার করুন।</string>
+    <string name="setting_dynamic_color_unavailable">Android 12 বা নতুন সংস্করণ প্রয়োজন</string>
+    <string name="setting_theme_color">থিম রঙ</string>
+    <string name="setting_theme_color_desc">ডায়নামিক রঙ বন্ধ থাকলে ব্যবহৃত হয়।</string>
+    <string name="setting_theme_color_disabled">রঙ বাছতে ডায়নামিক রঙ বন্ধ করুন।</string>
+    <string name="theme_custom">কাস্টম</string>
+    <string name="theme_preset_lime">লেবু</string>
+    <string name="theme_preset_yellow">হলুদ</string>
+    <string name="theme_preset_amber">অ্যাম্বার</string>
+    <string name="theme_preset_orange">কমলা</string>
+    <string name="theme_preset_cyan">সায়ান</string>
+    <string name="theme_preset_green">সবুজ</string>
+    <string name="theme_preset_blue">নীল</string>
+    <string name="theme_preset_teal">টিল</string>
+    <string name="theme_preset_red">লাল</string>
+    <string name="theme_preset_pink">গোলাপি</string>
+    <string name="theme_preset_purple">বেগুনি</string>
+    <string name="theme_preset_sepia">সেপিয়া</string>
+    <string name="theme_preset_olive">জলপাই</string>
+    <string name="theme_preset_ocean">মহাসাগর</string>
+    <string name="theme_preset_rose">গোলাপ</string>
+    <string name="theme_preset_lavender">ল্যাভেন্ডার</string>
+    <string name="theme_preset_paper">কাগজ</string>
+    <string name="theme_preset_moss">শ্যাওলা</string>
+    <string name="theme_preset_slate">স্লেট</string>
+    <string name="theme_preset_wisteria">উইস্টেরিয়া</string>
+    <string name="theme_preset_sand">বালি</string>
+    <string name="theme_preset_monochrome">একরঙা</string>
+    <string name="settings_section_language">ভাষা</string>
+    <string name="setting_language">অ্যাপের ভাষা</string>
+    <string name="language_system">সিস্টেম ডিফল্ট</string>
+    <string name="settings_section_about">সম্পর্কে</string>
+    <string name="setting_about">Material Gallery সম্পর্কে</string>
+    <!-- About screen. -->
+    <string name="screen_about">সম্পর্কে</string>
+    <string name="screen_licenses">লাইসেন্স</string>
+    <string name="about_version">সংস্করণ %1$s</string>
+    <string name="about_tagline">আপনার ছবির জন্য একটি ব্যক্তিগত, অফলাইন গ্যালারি।</string>
+    <string name="about_privacy_section">গোপনীয়তা</string>
+    <string name="about_privacy">গোপনীয়তা নীতি</string>
+    <string name="about_privacy_desc">Material Gallery আপনার ডেটা কীভাবে পরিচালনা করে</string>
+    <string name="privacy_title">গোপনীয়তা নীতি</string>
+    <string name="privacy_body">Material Gallery সম্পূর্ণ অফলাইনে কাজ করে। এটি ইন্টারনেট অনুমতির অনুরোধ করে না, এর কোনো নেটওয়ার্ক অ্যাক্সেস নেই, এবং এতে কোনো অ্যানালিটিক্স, বিজ্ঞাপন, ট্র্যাকার বা অ্যাকাউন্ট নেই।\n\nঅ্যাপটি শুধু-পঠনযোগ্য। এটি কেবল ছবি দেখানোর জন্যই এই ডিভাইসের ছবিতে অ্যাক্সেস চায় এবং কখনও সেগুলো সম্পাদনা, সরানো বা মুছে ফেলে না। আপনার পছন্দের, সেটিংস ও ভাষার বাছাই এই ডিভাইসেই অ্যাপের ব্যক্তিগত স্টোরেজে থাকে।\n\nআপনি নিজে শেয়ার করা বেছে নিলে এবং যে অ্যাপ বাছেন তার মাধ্যমে তবেই কোনো ছবি শেয়ার হয়। কিছুই আপলোড বা সিঙ্ক করা হয় না।</string>
+    <string name="about_source">সোর্স কোড</string>
+    <string name="about_source_desc">GitHub-এ Material Gallery দেখুন</string>
+    <string name="about_licenses">লাইসেন্স</string>
+    <string name="about_licenses_desc">ওপেন-সোর্স লাইসেন্স ও তৃতীয় পক্ষের নোটিশ</string>
+    <string name="about_support">সহায়তা</string>
+    <string name="about_support_issue">সমস্যা জানান</string>
+    <string name="about_support_issue_desc">GitHub-এ একটি issue খুলুন</string>
+    <string name="about_more_apps">আরও Material অ্যাপ</string>
+    <string name="about_more_apps_desc">Material শৈলীর আরও ওপেন-সোর্স অ্যাপ দেখুন।</string>
+    <string name="about_contact">যোগাযোগ</string>
+    <string name="contact_github">GitHub</string>
+    <string name="contact_email">ইমেল</string>
+    <string name="about_app_license">অ্যাপ লাইসেন্স</string>
+    <!-- Licenses screen. -->
+    <string name="licenses_empty">কোনো লাইসেন্স ফাইল পাওয়া যায়নি।</string>
+    <string name="license_view">লাইসেন্স দেখুন</string>
+    <string name="license_unavailable">লাইসেন্সের লেখা পাওয়া যায়নি।</string>
+</resources>

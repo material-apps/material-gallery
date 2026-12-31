@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Material Gallery mark: the Material Symbols Rounded photo_library glyph (leading
+    picture frame with a mountain cutout plus stacked library frames), drawn as one
+    tintable foreground path on the 108-unit adaptive-icon canvas. Scaled to 48dp and
+    centred at (54,54), the mark spans ~34..74 units, inside the 66dp safe-zone circle
+    and the 72dp masked viewport.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:translateX="30"
+        android:translateY="30"
+        android:scaleX="0.05"
+        android:scaleY="0.05">
+        <group android:translateY="960">
+            <path
+                android:fillColor="#1B1B1F"
+                android:pathData="M360-400h400L622-580l-92 120-62-80-108 140Zm-40 160q-33 0-56.5-23.5T240-320v-480q0-33 23.5-56.5T320-880h480q33 0 56.5 23.5T880-800v480q0 33-23.5 56.5T800-240H320Zm0-80h480v-480H320v480ZM160-80q-33 0-56.5-23.5T80-160v-560h80v560h560v80H160Zm160-720h480v480H320v-480Z" />
+        </group>
+    </group>
+</vector>
