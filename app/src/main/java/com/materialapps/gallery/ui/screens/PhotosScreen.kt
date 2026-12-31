@@ -20,6 +20,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.style.TextOverflow
@@ -41,7 +42,6 @@ import com.materialapps.gallery.ui.components.PhotoTile
 import java.text.SimpleDateFormat
 import java.time.ZoneId
 import java.util.Calendar
-import java.util.Locale
 import java.util.TimeZone
 
 /**
@@ -175,7 +175,7 @@ private fun MonthHeader(
     year: Int,
     month: Int,
 ) {
-    val locale = Locale.getDefault()
+    val locale = LocalConfiguration.current.locales[0]
     val zone = ZoneId.systemDefault()
     val label = remember(year, month, locale, zone) {
         if (year == 0 || month == 0) {

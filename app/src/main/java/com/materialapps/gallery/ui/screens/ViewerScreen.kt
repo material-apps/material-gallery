@@ -35,6 +35,7 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
@@ -51,7 +52,6 @@ import com.materialapps.gallery.ui.components.LoadingState
 import com.materialapps.gallery.ui.components.ZoomablePhoto
 import java.text.DateFormat as JavaDateFormat
 import java.util.Date
-import java.util.Locale
 
 /**
  * Full-screen photo viewer: a [HorizontalPager] of zoomable photos with a top app bar for
@@ -127,7 +127,7 @@ fun ViewerScreen(
     val currentPhoto = photos.getOrNull(pagerState.currentPage)
     LaunchedEffect(currentPhoto?.id) { zoomed = false }
 
-    val locale = Locale.getDefault()
+    val locale = LocalConfiguration.current.locales[0]
     val titleLabel = if (currentPhoto == null || currentPhoto.dateMillis <= 0L) {
         stringResource(R.string.viewer_date_unknown)
     } else {
@@ -244,7 +244,7 @@ private fun PhotoInfoSheet(
 ) {
     ModalBottomSheet(onDismissRequest = onDismiss) {
         val context = LocalContext.current
-        val locale = Locale.getDefault()
+        val locale = LocalConfiguration.current.locales[0]
         val dateTimeLabel = if (photo.dateMillis <= 0L) {
             stringResource(R.string.viewer_date_unknown)
         } else {
