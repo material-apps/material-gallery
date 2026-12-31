@@ -89,7 +89,7 @@ class TimelineTest {
         // Both are January in UTC...
         val utcSections = buildTimeline(listOf(lateJan, earlyJan), utc)
         assertEquals(1, utcSections.size)
-        assertEquals(listOf(1, 2), utcSections[0].photos.map { it.id })
+        assertEquals(listOf(1L, 2L), utcSections[0].photos.map { it.id })
 
         // ...but Tokyo sees Feb 1 08:30 and Jan 31 23:30, two separate months.
         val tokyoSections = buildTimeline(listOf(lateJan, earlyJan), tokyo)

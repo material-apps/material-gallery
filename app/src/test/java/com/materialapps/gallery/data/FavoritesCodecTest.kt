@@ -49,7 +49,7 @@ class FavoritesCodecTest {
     fun encodeDropsZeroAndNegativeValues() {
         assertEquals("1,5", FavoritesCodec.encode(setOf(-3L, 0L, 5L, 1L)))
         assertEquals("", FavoritesCodec.encode(setOf(0L, -1L)))
-        assertEquals("", FavoritesCodec.decode(FavoritesCodec.encode(setOf(0L, -1L))))
+        assertTrue(FavoritesCodec.decode(FavoritesCodec.encode(setOf(0L, -1L))).isEmpty())
     }
 
     @Test
