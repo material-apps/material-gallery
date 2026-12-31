@@ -58,4 +58,4 @@ fun photoFromColumns(
 
 /** Orders photos newest first, breaking equal-date ties by id descending. */
 fun sortPhotosNewestFirst(photos: List<Photo>): List<Photo> =
-    photos.sortedWith(compareByDescending { it.dateMillis }.thenByDescending { it.id })
+    photos.sortedWith(compareByDescending<Photo> { it.dateMillis }.thenByDescending { it.id })
