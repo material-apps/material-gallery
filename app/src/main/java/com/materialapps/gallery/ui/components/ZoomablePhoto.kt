@@ -96,7 +96,9 @@ private fun fittedContentSize(
  * Full-size photo page with pinch/double-tap zoom and pan. Shows a loading indicator while
  * the full image decodes and a broken-image state when it cannot be loaded. Unzoomed
  * single-finger drags are left unconsumed so an enclosing pager can scroll; while zoomed
- * the gesture consumes pans. [onZoomedChange] reports zoom state transitions.
+ * the gesture consumes pans. [onZoomedChange] reports zoom state transitions and
+ * [onSingleTap] fires for single taps (after the double-tap timeout when double-tap zoom is
+ * handled).
  */
 @Composable
 fun ZoomablePhoto(
@@ -104,6 +106,7 @@ fun ZoomablePhoto(
     images: ImageLoader,
     modifier: Modifier = Modifier,
     onZoomedChange: (Boolean) -> Unit = {},
+    onSingleTap: () -> Unit = {},
 ) {
     val uri = remember(photo.uri) { Uri.parse(photo.uri) }
     var attempt by remember(photo.id) { mutableStateOf(0) }
@@ -120,6 +123,7 @@ fun ZoomablePhoto(
     var viewSize by remember { mutableStateOf(IntSize.Zero) }
     val loadingLabel = stringResource(R.string.viewer_loading)
     val currentOnZoomedChange by rememberUpdatedState(onZoomedChange)
+    val currentOnSingleTap by rememberUpdatedState(onSingleTap)
     val isZoomed by remember(photo.id) { derivedStateOf { zoom.isZoomed } }
     LaunchedEffect(isZoomed) { currentOnZoomedChange(isZoomed) }
 
@@ -206,6 +210,7 @@ fun ZoomablePhoto(
                         }
                         .pointerInput(photo.id) {
                             detectTapGestures(
+                                onTap = { currentOnSingleTap() },
                                 onDoubleTap = { position ->
                                     if (viewSize.width > 0 && viewSize.height > 0) {
                                         val width = viewSize.width.toFloat()

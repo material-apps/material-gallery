@@ -33,6 +33,7 @@
     <string name="viewer_load_error">Не удалось открыть это фото</string>
     <string name="viewer_loading">Загрузка фото</string>
     <string name="viewer_share_chooser">Поделиться фото</string>
+    <string name="viewer_open_with">Открыть с помощью</string>
     <string name="viewer_info_title">Сведения</string>
     <string name="viewer_info_album">Альбом</string>
     <string name="viewer_info_date">Дата съёмки</string>
@@ -68,6 +69,11 @@
     <string name="setting_theme_color">Цвет темы</string>
     <string name="setting_theme_color_desc">Используется, когда динамический цвет выключен.</string>
     <string name="setting_theme_color_disabled">Отключите динамический цвет, чтобы выбрать цвет.</string>
+    <string name="setting_grid_size">Размер сетки</string>
+    <string name="setting_grid_size_desc">Размер миниатюр фото в сетках.</string>
+    <string name="grid_size_small">Маленький</string>
+    <string name="grid_size_medium">Средний</string>
+    <string name="grid_size_large">Большой</string>
     <string name="theme_custom">Свой</string>
     <string name="theme_preset_lime">Лаймовый</string>
     <string name="theme_preset_yellow">Жёлтый</string>

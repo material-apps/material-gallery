@@ -9,7 +9,7 @@
   <img src="https://img.shields.io/badge/Compose%20Material%203-Expressive-6750A4" alt="Jetpack Compose Material 3 Expressive">
 </p>
 
-<p align="center"><strong>Status:</strong> source complete, not yet built or released. The first CI run and release are pending; the app is under development until it has been built.</p>
+<p align="center"><strong>Status:</strong> v1.0.0 built and verified in CI; v1.0.1 source is ready and its CI build is pending. No public release has been published yet.</p>
 
 ## Preview
 
@@ -33,7 +33,7 @@ The store icon and feature graphic are generated (`fastlane/metadata/android/en-
 
 <p align="center">Android 8.0+ · signed release APK · SHA-256 checksums in release assets</p>
 
-<p align="center">No APK has been published yet. Once v1.0.0 is tagged, the GitHub Actions release workflow builds the signed APK (and AAB) and the release is published manually from the tag. Builds run in CI only; this repository has no Gradle wrapper, so use Gradle 9.6.1 through GitHub Actions or an installed Gradle. There is no F-Droid listing yet.</p>
+<p align="center">No public GitHub Release has been published yet (no release tag exists). The GitHub Actions Release workflow builds the signed release APK (and AAB) with SHA-256 checksums; current builds are CI workflow artifacts, and a GitHub Release is published manually from a tag. Builds run in CI only; this repository has no Gradle wrapper, so use Gradle 9.6.1 through GitHub Actions or an installed Gradle. There is no F-Droid listing yet.</p>
 
 ## Privacy
 
@@ -63,12 +63,12 @@ Material Gallery declares exactly three photo-read permissions and nothing else:
 ## Features
 
 - Timeline grid of local photos, newest first, grouped under localized month-year headers; photos without a usable date appear in an "Unknown date" section
-- Adaptive square grid (108dp minimum column width, 2dp gaps) with cached thumbnails, loading placeholders, and an error fallback
-- Viewer: swipe between photos, pinch-to-zoom and double-tap-to-zoom (1×–5×, double-tap toggles 2.5×), pan while zoomed, back, favorite toggle, single-photo share, and a details sheet with name, album, date, dimensions, size, and type
+- Adaptive square grid with Small (80dp) / Medium (108dp) / Large (140dp) tile size, persisted in Settings as **Grid size**; grids also respond to pinch-to-resize. 2dp gaps, cached thumbnails, loading placeholders, and an error fallback
+- Viewer: swipe between photos, pinch-to-zoom and double-tap-to-zoom (1×–5×, double-tap toggles 2.5×), pan while zoomed, back, tap the photo to hide or show the top bar controls, favorite toggle, single-photo share, and a details sheet with name, album, date, dimensions, size, type, and **Open with** (system chooser with a read-only grant)
 - Albums derived from `MediaStore` buckets (cover, name, photo count) with an album detail grid; read-only, no creating or renaming albums
 - On expanded windows (tablets and foldables, 840dp and wider) Albums opens as a two-pane list-detail layout: the album list stays on the left with the selected row highlighted, and the selected album's grid appears on the right (selection survives opening a photo)
 - Favorites: locally persisted photo IDs, shown in timeline order with the favorite toggle in the viewer
-- Settings: Dark theme (System / Light / Dark), Dynamic Color on Android 12+, 22 theme color presets, app language (20 languages), and About
+- Settings: Dark theme (System / Light / Dark), Dynamic Color on Android 12+, 22 theme color presets, Grid size (Small / Medium / Large), app language (20 languages), and About
 - About and Licenses screens with the privacy policy, source link, issue tracker, and bundled open-source license texts
 - Responsive navigation: bottom navigation bar on compact windows (< 600dp), navigation rail on medium and wider windows, and detail routes pushed above the shell
 - 20 languages, including right-to-left Arabic and Urdu, with the system language as the default; Unbounded and Inter typography

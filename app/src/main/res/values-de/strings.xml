@@ -33,6 +33,7 @@
     <string name="viewer_load_error">Dieses Foto konnte nicht geöffnet werden</string>
     <string name="viewer_loading">Foto wird geladen</string>
     <string name="viewer_share_chooser">Foto teilen</string>
+    <string name="viewer_open_with">Öffnen mit</string>
     <string name="viewer_info_title">Details</string>
     <string name="viewer_info_album">Album</string>
     <string name="viewer_info_date">Aufnahmedatum</string>
@@ -66,6 +67,11 @@
     <string name="setting_theme_color">Themenfarbe</string>
     <string name="setting_theme_color_desc">Wird verwendet, wenn die dynamische Farbe aus ist.</string>
     <string name="setting_theme_color_disabled">Schalte die dynamische Farbe aus, um eine Farbe zu wählen.</string>
+    <string name="setting_grid_size">Rastergröße</string>
+    <string name="setting_grid_size_desc">Größe der Fotokacheln in Rastern.</string>
+    <string name="grid_size_small">Klein</string>
+    <string name="grid_size_medium">Mittel</string>
+    <string name="grid_size_large">Groß</string>
     <string name="theme_custom">Benutzerdefiniert</string>
     <string name="theme_preset_lime">Limette</string>
     <string name="theme_preset_yellow">Gelb</string>

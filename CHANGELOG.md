@@ -5,11 +5,36 @@ All notable changes to Material Gallery are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.0.1] - Unreleased
+
+Polish release: header spacing fix, grid size control, viewer chrome toggle,
+and "Open with".
+
+### Added
+
+- Settings: **Grid size** (Small / Medium / Large) picks the minimum photo
+  tile width; grids also respond to pinch-to-resize.
+- Viewer: tap a photo to hide or show the top bar controls; changing photos
+  resets the bar to visible.
+- Photo details sheet: **Open with** launches the system chooser with
+  `ACTION_VIEW` and a read-only grant.
+
+### Fixed
+
+- Removed the blank band above the top app bar by using the standard small
+  `TopAppBar` on all top-level tabs.
+- Large-font layouts stack the photo details rows and the partial-access
+  banner at 1.5× font scale.
+- The Favorites viewer returns to Favorites after the last favorite is
+  unfavorited instead of showing an unavailable message.
+- Licenses lists bundled license files off the main thread.
+
 ## [1.0.0] - Unreleased
 
 First release of Material Gallery, version 1.0.0 (version code 10000): a
 private, offline, read-only photo browser for Android built with Material 3
-Expressive. Source complete; not yet built or released.
+Expressive. Built and verified in CI (run `52879372377`); not yet tagged
+or published as a GitHub Release.
 
 ### Added
 
@@ -74,5 +99,6 @@ Expressive. Source complete; not yet built or released.
   or background services. Favorites and settings stay in local app-private
   storage; Android cloud backup is disabled.
 
-[Unreleased]: https://github.com/material-apps/material-gallery/compare/v1.0.0...HEAD
+[Unreleased]: https://github.com/material-apps/material-gallery/compare/v1.0.1...HEAD
+[1.0.1]: https://github.com/material-apps/material-gallery/compare/v1.0.0...v1.0.1
 [1.0.0]: https://github.com/material-apps/material-gallery/releases/tag/v1.0.0

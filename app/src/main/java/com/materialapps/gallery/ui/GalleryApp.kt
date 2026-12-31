@@ -28,7 +28,6 @@ import androidx.compose.foundation.layout.windowInsetsPadding
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.MediumTopAppBar
 import androidx.compose.material3.NavigationBar
 import androidx.compose.material3.NavigationBarItem
 import androidx.compose.material3.NavigationRail
@@ -36,6 +35,7 @@ import androidx.compose.material3.NavigationRailItem
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
+import androidx.compose.material3.TopAppBar
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.collectAsState
@@ -53,6 +53,7 @@ import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.style.TextOverflow
 import com.materialapps.gallery.R
 import com.materialapps.gallery.data.AppSettings
+import com.materialapps.gallery.data.GridSize
 import com.materialapps.gallery.data.ImageLoader
 import com.materialapps.gallery.data.MediaAccess
 import com.materialapps.gallery.ui.nav.DetailRoute
@@ -106,7 +107,7 @@ private fun tabContentTransform(): ContentTransform =
 
 /**
  * Navigable app shell: hosts the top-level destinations inside a compact bottom bar or a
- * medium+ navigation rail, each with a shared medium top app bar titled by the selected
+ * medium+ navigation rail, each with a shared small top app bar titled by the selected
  * destination, and pushes detail routes above the shell with the collection fade+scale route
  * transitions (STYLE.md §10).
  *
@@ -128,6 +129,10 @@ fun GalleryApp(
     var selectedAlbumId by rememberSaveable { mutableStateOf<String?>(null) }
     val windowSize = rememberWindowSize()
     val navMode = navModeFor(windowSize)
+
+    val onGridSizeChange: (GridSize) -> Unit = { new ->
+        viewModel.updateSettings { it.copy(gridSize = new) }
+    }
 
     val selectTop: (TopLevel) -> Unit = { level -> nav = nav.selectTop(level) }
     val backFrom: (DetailRoute) -> Unit = { from ->
@@ -196,6 +201,8 @@ fun GalleryApp(
                     },
                     selectedAlbumId = selectedAlbumId,
                     onSelectAlbum = { selectedAlbumId = it },
+                    gridSize = settings.gridSize,
+                    onGridSizeChange = onGridSizeChange,
                 )
             } else {
                 when (detail) {
@@ -222,6 +229,8 @@ fun GalleryApp(
                             )
                         },
                         onBack = { backFrom(detail) },
+                        gridSize = settings.gridSize,
+                        onGridSizeChange = onGridSizeChange,
                     )
 
                     is DetailRoute.Viewer -> {
@@ -268,7 +277,7 @@ fun GalleryApp(
 }
 
 /**
- * Top-level destination shell: shared medium top app bar plus bottom [NavigationBar] on
+ * Top-level destination shell: shared small top app bar plus bottom [NavigationBar] on
  * compact windows, or [NavigationRail] beside the app bar and content on medium and wider
  * windows.
  */
@@ -296,6 +305,8 @@ private fun TopLevelShell(
     onAlbumPhotoClick: (String, Int) -> Unit,
     selectedAlbumId: String?,
     onSelectAlbum: (String?) -> Unit,
+    gridSize: GridSize,
+    onGridSizeChange: (GridSize) -> Unit,
     modifier: Modifier = Modifier,
 ) {
     when (navMode) {
@@ -303,7 +314,7 @@ private fun TopLevelShell(
             modifier = modifier.fillMaxSize(),
             containerColor = MaterialTheme.colorScheme.surface,
             topBar = {
-                MediumTopAppBar(
+                TopAppBar(
                     title = {
                         Text(
                             text = stringResource(topLevelTitleRes(currentTab)),
@@ -345,6 +356,8 @@ private fun TopLevelShell(
                     onAlbumPhotoClick = onAlbumPhotoClick,
                     selectedAlbumId = selectedAlbumId,
                     onSelectAlbum = onSelectAlbum,
+                    gridSize = gridSize,
+                    onGridSizeChange = onGridSizeChange,
                     modifier = Modifier.fillMaxSize(),
                 )
             }
@@ -365,7 +378,7 @@ private fun TopLevelShell(
                     .weight(1f)
                     .fillMaxHeight(),
             ) {
-                MediumTopAppBar(
+                TopAppBar(
                     title = {
                         Text(
                             text = stringResource(topLevelTitleRes(currentTab)),
@@ -405,6 +418,8 @@ private fun TopLevelShell(
                         onAlbumPhotoClick = onAlbumPhotoClick,
                         selectedAlbumId = selectedAlbumId,
                         onSelectAlbum = onSelectAlbum,
+                        gridSize = gridSize,
+                        onGridSizeChange = onGridSizeChange,
                         modifier = Modifier.fillMaxSize(),
                     )
                 }
@@ -435,6 +450,8 @@ private fun TopLevelContent(
     onAlbumPhotoClick: (String, Int) -> Unit,
     selectedAlbumId: String?,
     onSelectAlbum: (String?) -> Unit,
+    gridSize: GridSize,
+    onGridSizeChange: (GridSize) -> Unit,
     modifier: Modifier = Modifier,
 ) {
     when (tab) {
@@ -447,6 +464,8 @@ private fun TopLevelContent(
             onManageAccess = onManageAccess,
             onRetry = onRetry,
             onPhotoClick = onPhotoClick,
+            gridSize = gridSize,
+            onGridSizeChange = onGridSizeChange,
             modifier = modifier,
         )
 
@@ -461,6 +480,8 @@ private fun TopLevelContent(
                 onPhotoClick = onAlbumPhotoClick,
                 selectedAlbumId = selectedAlbumId,
                 onSelectAlbum = onSelectAlbum,
+                gridSize = gridSize,
+                onGridSizeChange = onGridSizeChange,
                 modifier = modifier,
             )
         } else {
@@ -485,6 +506,8 @@ private fun TopLevelContent(
             onOpenSettings = onOpenSettings,
             onRetry = onRetry,
             onPhotoClick = onFavoritePhotoClick,
+            gridSize = gridSize,
+            onGridSizeChange = onGridSizeChange,
             modifier = modifier,
         )
 

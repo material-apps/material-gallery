@@ -1,0 +1,9 @@
+Material Gallery 1.0.1
+
+Polish update: cleaner header spacing, grid size control, and quicker viewer controls.
+
+- Fixed the blank band above the top app bar
+- Grid size settings (Small / Medium / Large) plus pinch-to-resize on photo grids
+- Tap a photo in the viewer to hide or show the controls
+- Open with in photo details
+- Large-font layout fixes and faster Licenses loading

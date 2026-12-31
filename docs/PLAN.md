@@ -5,7 +5,7 @@
 Material Gallery is a read-only, offline, local photo browser for Android in the Material Apps collection. It follows the collection contract (`../DESIGN.md`, `../STYLE.md`, `../AGENTS.md`):
 
 - App: **Material Gallery** (`material-gallery`), package/namespace `com.materialapps.gallery`.
-- Version `1.0.0` / `versionCode 10000`; GPL-3.0-or-later.
+- Version `1.0.1` / `versionCode 10001`; GPL-3.0-or-later.
 - Material 3 Expressive (`MaterialExpressiveTheme`, stock Compose Material3 defaults, `STYLE.md` tokens only), default seed `#FFC107`.
 - Kotlin + Jetpack Compose; minSdk 26, target/compile SDK 37 (minor API level 1); AGP 9.4.1, Gradle 9.6.1, Compose BOM 2026.11.01, Material3 1.5.0, Java 17.
 - No third-party runtime dependencies beyond the collection-approved Compose, AndroidX, and MaterialKolor set used by material-calc; JUnit 4.13.2 is test-only.
@@ -95,7 +95,7 @@ Rationale:
 
 ### About and Licenses
 
-- About page follows the collection About pattern: logo/name/version header, description card, Privacy (policy/source), Support, More Material Apps, Contact row, copyright footer; version from the build (`1.0.0`).
+- About page follows the collection About pattern: logo/name/version header, description card, Privacy (policy/source), Support, More Material Apps, Contact row, copyright footer; version from the build (`1.0.1`).
 - Licenses sub-screen lists and displays the bundled license texts from `assets/licenses/` (Apache-2.0, CC-BY-4.0, GPL-3.0, MIT, OFL-1.1, THIRD-PARTY-NOTICES), mirroring material-calc's license viewer.
 
 ## Navigation and window sizes
@@ -144,7 +144,7 @@ material-gallery/
 │       │   ├── assets/licenses/     # 6 license/notice texts
 │       │   ├── res/
 │       │   │   ├── font/            # inter_variable.ttf, unbounded_variable.ttf, inter_bold.ttf
-│       │   │   ├── values/          # strings.xml (143 default strings + 1 plural), colors.xml, themes.xml
+│       │   │   ├── values/          # strings.xml (149 default strings + 1 plural), colors.xml, themes.xml
 │       │   │   ├── values-night/    # colors.xml, themes.xml
 │       │   │   ├── values-<locale>/ # 19 translated locale string files (S9–S11)
 │       │   │   ├── xml/locales_config.xml
@@ -273,7 +273,7 @@ The access state is part of gallery state; the UI renders `DENIED` empty states,
 
 Pure JVM JUnit tests (`junit:junit:4.13.2`, test-only), run in CI via `gradle testDebugUnitTest`. No Robolectric or instrumented tests (no new dependencies).
 
-Implemented test coverage (14 test files, 149 `@Test` methods):
+Implemented test coverage (14 test files, 152 `@Test` methods):
 
 - `ThemePresetsTest` — 22 presets in Style order (monochrome last), distinct opaque seeds, default seed `#FFC107` at its index, `presetIndexOf` lookup/rejection.
 - `AppLocaleTest` — 20 supported locales in picker order, normalization of platform/stored tags (including `system` and `zh` variants).
@@ -282,7 +282,7 @@ Implemented test coverage (14 test files, 149 `@Test` methods):
 - `AlbumsTest` — grouping by bucket, first-photo cover, blank-name fallback, count/name/bucket-id sorting, `photosInAlbum` order.
 - `FavoritesCodecTest` — encode/decode round-trip, sorting, trimming, invalid/zero/negative/duplicate handling, large ids.
 - `MediaAccessTest` — permission constants, SDK request lists (<=32, 33, 34+), and access resolution matrix → `FULL` / `PARTIAL` / `DENIED`.
-- `GallerySettingsTest` — defaults (seed `#FFC107`, dynamic on, dark System, system locale), key names and typed storage, round-trip, preset index write behavior, corrupt/wrong-type fallback, locale normalization, favorites untouched by settings writes.
+- `GallerySettingsTest` — defaults (seed `#FFC107`, dynamic on, dark System, system locale, grid size MEDIUM), key names and typed storage, round-trip, preset index write behavior, corrupt/wrong-type fallback, locale normalization, grid size `fromKey`/invalid fallback/`smaller`/`larger` clamp, favorites untouched by settings writes.
 - `ImageSizingTest` — `sampleSizeFor` non-positive/boundary cases, power-of-two doubling, small `maxPx`, and 1-shl30 cap.
 - `NavStateTest` — tab selection, push/pop detail stack, back at root, key save/restore, malformed-key rejection.
 - `ViewerSelectionTest` — `viewerPhotos` resolution for PHOTOS, FAVORITES (membership/order), and ALBUM (bucket/order), empty cases.
@@ -312,12 +312,12 @@ Additional tests are added alongside each slice for new pure logic; regressions 
   - Release (`release.yml`): push tag `vX.Y.Z` (or dispatch with matching version) validates `appVersionName`/`appVersionCode` against the tag, builds signed `assembleRelease bundleRelease` with R8 full mode + resource shrinking, verifies APK/AAB signatures, generates `SHA256SUMS`, uploads workflow artifact `material-gallery-release` (APK, AAB, `SHA256SUMS`, R8 `mapping.txt`); a public GitHub Release titled `Material Gallery <version>` is created only by manual dispatch from the tagged commit with `publish=true` and attaches APK + `SHA256SUMS` with notes from `CHANGELOG.md` (R8 mapping stays in the artifact).
   - `-PallowUnsignedRelease=true` escape hatch retained for unsigned dry-runs; normal release builds fail if signing env vars are missing.
   - APK size target `< 10 MB`; release workflow reports size and warns above 10 MB.
-  - Version lines `val appVersionName = "1.0.0"` and `val appVersionCode = 10000` in `app/build.gradle.kts` are grepped by the release workflow and must stay in that exact form.
+  - Version lines `val appVersionName = "1.0.1"` and `val appVersionCode = 10001` in `app/build.gradle.kts` are grepped by the release workflow and must stay in that exact form.
 - S13 audits and fixes are complete: STYLE/DESIGN conformance, accessibility, RTL/locale QA, permissions/privacy audit (only the three read permissions, no INTERNET, no writes), performance/size, and audit fixes (S13b).
 
 ## Final status
 
-Implementation slices, the S13 audit + fixes (S13b), deep-audit R1 + fix rounds F1/F2, test expansion (144 `@Test` across 14 files), locale QA round 2, fastlane store graphics (`icon.png` + `featureGraphic.png`), deep-audit R2a + fix round F3 (delta pass clean), deep-audit R2b (docs/assets/language/contract) verdict Pass, B1 (two-pane Albums on expanded+ windows, `isAlbumsTwoPane` helper, `albums_select_hint` in 20 locales, Licenses listing `runCatching`; 149 `@Test` across 14 files), A1 (Favorites auto-return, stacked large-font layouts, direct `PermissionRequired`, cached `ImageBitmap`, async Licenses listing, `theme_preset` fallback), C1 (two-pane selection hoisted to the shell, `selected` semantics on album rows, Licenses cancellation rethrow), and D1 (deep-audit R3: two-pane split only when access is granted and photos are Ready non-empty, two-pane album header heading semantics, doc blockers; `docs/QA.md` manual QA checklist added) are complete; next: first CI build/release pending (user-triggered). Source complete, not yet built or released.
+Implementation slices, the S13 audit + fixes (S13b), deep-audit R1 + fix rounds F1/F2, test expansion (144 `@Test` across 14 files), locale QA round 2, fastlane store graphics (`icon.png` + `featureGraphic.png`), deep-audit R2a + fix round F3 (delta pass clean), deep-audit R2b (docs/assets/language/contract) verdict Pass, B1 (two-pane Albums on expanded+ windows, `isAlbumsTwoPane` helper, `albums_select_hint` in 20 locales, Licenses listing `runCatching`; 149 `@Test` across 14 files), A1 (Favorites auto-return, stacked large-font layouts, direct `PermissionRequired`, cached `ImageBitmap`, async Licenses listing, `theme_preset` fallback), C1 (two-pane selection hoisted to the shell, `selected` semantics on album rows, Licenses cancellation rethrow), D1 (deep-audit R3: two-pane split only when access is granted and photos are Ready non-empty, two-pane album header heading semantics, doc blockers; `docs/QA.md` manual QA checklist added), and P1a (small `TopAppBar` shell header fix, `GridSize` setting persisted as `grid_size`, Settings grid-size row + `ChoiceSheet`, pinch-to-resize on Photos/Favorites/album grids; 152 `@Test` across 14 files; 148 default strings = 113 translatable + 35 non-translatable + 1 plural; 19 locales at 113 + plural) and P1b (viewer tap-to-hide controls, **Open with** in photo details, version `1.0.1` / `10001`, `viewer_open_with` in 20 locales; 149 default strings = 114 translatable + 35 non-translatable + 1 plural; 19 locales at 114 + plural; 152 `@Test` across 14 files) are complete. 1.0.0 passed CI (149 tests, lint, release build; run `52879372377`) and its signed artifact was downloaded; the 1.0.1 changes are not yet built; next: CI build + release APK/AAB for 1.0.1 pending (user-triggered).
 
 - [x] S1a Scaffold/config; S1b English strings.
 - [x] S2a Pure data core + tests; S2b Nav/window/zoom + tests.
@@ -335,6 +335,8 @@ Implementation slices, the S13 audit + fixes (S13b), deep-audit R1 + fix rounds 
 - [x] B1 two-pane Albums (expanded+ windows; 149 `@Test` across 14 files; 143 default strings = 108 translatable + 35 non-translatable + 1 plural; 19 locales at 108 + plural).
 - [x] A1 deferred-item fixes (Favorites viewer auto-return, large-font stacked layouts, direct `PermissionRequired` on `DENIED`, cached `ImageBitmap`, async license listing, `theme_preset` fallback; 144→148 `@Test`).
 - [x] C1 hoisted two-pane selection in the `GalleryApp` shell with auto-clear, `selected` semantics on every album row, Licenses `CancellationException` rethrow.
+- [x] P1a polish: shell top bar switched from `MediumTopAppBar` to the standard small `TopAppBar` in both BAR and RAIL branches (no blank expanded space); grid size setting (`SMALL` 80dp / `MEDIUM` 108dp / `LARGE` 140dp), persisted `grid_size`, Settings Appearance row + `ChoiceSheet`, pinch-to-resize thresholds 1.25 / 0.8 on Photos, Favorites, and Album detail grids (single-finger scroll unaffected); 5 new translated strings in all 20 locales; 149→152 `@Test`; docs synced (152 `@Test` across 14 files; 148 default strings = 113 translatable + 35 non-translatable + 1 plural; 19 locales at 113 + plural).
+- [x] P1b polish: viewer tap-to-hide controls (`ZoomablePhoto(onSingleTap)` + `chromeVisible` `rememberSaveable` conditional `TopAppBar`, reset on photo change); **Open with** in the photo details sheet (`ACTION_VIEW` chooser with read grant, `viewer_open_with` in 20 locales); version `1.0.1` / `10001` with CHANGELOG `[1.0.1]` and `changelogs/10001.txt`; docs synced (149 default strings = 114 translatable + 35 non-translatable + 1 plural; 19 locales at 114 + plural; 152 `@Test`).
 - [x] D1 deep-audit R3 fixes: `AlbumsTwoPane` splits only when access is granted and photos are `Ready` non-empty (otherwise full-width `AlbumsListContent` in every state), auto-clear keyed on the `Ready` photo list (empty included), two-pane album header `heading()` semantics, `AlbumRow` KDoc wording, PLAN/style-notes doc blockers, docs synced, and `docs/QA.md` manual QA checklist (linked from README/AGENTS).
 
-`docs/spec.md` is the authoritative behavior specification derived from the implemented code (permissions/media access, photo model and MediaStore query, timeline, albums, favorites, image loading, navigation/routes, screens, theme, localization, persistence, accessibility, non-goals/known limitations). This plan keeps the original design intent and file map; where implementation details differ slightly, `docs/spec.md` and `docs/style-notes.md` describe the actual code. Behavior is not yet runtime-verified: no build, test, or CI run has been executed, the repository is not initialized/committed, no keystore exists, fastlane store icon/feature graphic are generated, and real device `phoneScreenshots/` are pending.
+`docs/spec.md` is the authoritative behavior specification derived from the implemented code (permissions/media access, photo model and MediaStore query, timeline, albums, favorites, image loading, navigation/routes, screens, theme, localization, persistence, accessibility, non-goals/known limitations). This plan keeps the original design intent and file map; where implementation details differ slightly, `docs/spec.md` and `docs/style-notes.md` describe the actual code. 1.0.0 passed CI (149 tests, lint, release build; run `52879372377`) and its signed artifact was downloaded; the 1.0.1 changes are not yet built; the repository is initialized and pushed; the local keystore exists (`keys/material-gallery/`); runtime/device QA and real device `phoneScreenshots/` are pending, and the fastlane store icon/feature graphic are generated.

@@ -35,6 +35,7 @@
     <string name="viewer_load_error">Couldn\'t open this photo</string>
     <string name="viewer_loading">Loading photo</string>
     <string name="viewer_share_chooser">Share photo</string>
+    <string name="viewer_open_with">Open with</string>
     <string name="viewer_info_title">Details</string>
     <string name="viewer_info_album">Album</string>
     <string name="viewer_info_date">Date taken</string>
@@ -72,6 +73,11 @@
     <string name="setting_theme_color">Theme color</string>
     <string name="setting_theme_color_desc">Used when dynamic color is off.</string>
     <string name="setting_theme_color_disabled">Turn off dynamic color to choose a color.</string>
+    <string name="setting_grid_size">Grid size</string>
+    <string name="setting_grid_size_desc">Size of photo tiles in grids.</string>
+    <string name="grid_size_small">Small</string>
+    <string name="grid_size_medium">Medium</string>
+    <string name="grid_size_large">Large</string>
     <string name="theme_custom">Custom</string>
     <string name="theme_preset_lime">Lime</string>
     <string name="theme_preset_yellow">Yellow</string>

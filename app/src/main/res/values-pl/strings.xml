@@ -33,6 +33,7 @@
     <string name="viewer_load_error">Nie udało się otworzyć tego zdjęcia</string>
     <string name="viewer_loading">Wczytywanie zdjęcia</string>
     <string name="viewer_share_chooser">Udostępnij zdjęcie</string>
+    <string name="viewer_open_with">Otwórz za pomocą</string>
     <string name="viewer_info_title">Szczegóły</string>
     <string name="viewer_info_album">Album</string>
     <string name="viewer_info_date">Data wykonania</string>
@@ -68,6 +69,11 @@
     <string name="setting_theme_color">Kolor motywu</string>
     <string name="setting_theme_color_desc">Używany, gdy kolor dynamiczny jest wyłączony.</string>
     <string name="setting_theme_color_disabled">Wyłącz kolor dynamiczny, aby wybrać kolor.</string>
+    <string name="setting_grid_size">Rozmiar siatki</string>
+    <string name="setting_grid_size_desc">Rozmiar miniatur zdjęć w siatkach.</string>
+    <string name="grid_size_small">Mały</string>
+    <string name="grid_size_medium">Średni</string>
+    <string name="grid_size_large">Duży</string>
     <string name="theme_custom">Niestandardowy</string>
     <string name="theme_preset_lime">Limonka</string>
     <string name="theme_preset_yellow">Żółty</string>

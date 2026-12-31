@@ -33,6 +33,7 @@
     <string name="viewer_load_error">এই ছবিটি খোলা যায়নি</string>
     <string name="viewer_loading">ছবি লোড হচ্ছে</string>
     <string name="viewer_share_chooser">ছবি শেয়ার করুন</string>
+    <string name="viewer_open_with">দিয়ে খুলুন</string>
     <string name="viewer_info_title">বিবরণ</string>
     <string name="viewer_info_album">অ্যালবাম</string>
     <string name="viewer_info_date">তোলার তারিখ</string>
@@ -66,6 +67,11 @@
     <string name="setting_theme_color">থিম রঙ</string>
     <string name="setting_theme_color_desc">ডায়নামিক রঙ বন্ধ থাকলে ব্যবহৃত হয়।</string>
     <string name="setting_theme_color_disabled">রঙ বাছতে ডায়নামিক রঙ বন্ধ করুন।</string>
+    <string name="setting_grid_size">গ্রিডের আকার</string>
+    <string name="setting_grid_size_desc">গ্রিডে ছবির টাইলের আকার।</string>
+    <string name="grid_size_small">ছোট</string>
+    <string name="grid_size_medium">মাঝারি</string>
+    <string name="grid_size_large">বড়</string>
     <string name="theme_custom">কাস্টম</string>
     <string name="theme_preset_lime">লেবু</string>
     <string name="theme_preset_yellow">হলুদ</string>

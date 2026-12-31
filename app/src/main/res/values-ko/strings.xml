@@ -33,6 +33,7 @@
     <string name="viewer_load_error">이 사진을 열 수 없습니다</string>
     <string name="viewer_loading">사진 불러오는 중</string>
     <string name="viewer_share_chooser">사진 공유</string>
+    <string name="viewer_open_with">다음으로 열기</string>
     <string name="viewer_info_title">정보</string>
     <string name="viewer_info_album">앨범</string>
     <string name="viewer_info_date">촬영 날짜</string>
@@ -65,6 +66,11 @@
     <string name="setting_theme_color">테마 색상</string>
     <string name="setting_theme_color_desc">동적 색상이 꺼져 있을 때 사용됩니다.</string>
     <string name="setting_theme_color_disabled">색상을 선택하려면 동적 색상을 끄세요.</string>
+    <string name="setting_grid_size">그리드 크기</string>
+    <string name="setting_grid_size_desc">그리드의 사진 타일 크기입니다.</string>
+    <string name="grid_size_small">작게</string>
+    <string name="grid_size_medium">보통</string>
+    <string name="grid_size_large">크게</string>
     <string name="theme_custom">사용자 지정</string>
     <string name="theme_preset_lime">라임</string>
     <string name="theme_preset_yellow">노랑</string>

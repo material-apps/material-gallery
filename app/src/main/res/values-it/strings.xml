@@ -33,6 +33,7 @@
     <string name="viewer_load_error">Impossibile aprire questa foto</string>
     <string name="viewer_loading">Caricamento foto</string>
     <string name="viewer_share_chooser">Condividi foto</string>
+    <string name="viewer_open_with">Apri con</string>
     <string name="viewer_info_title">Dettagli</string>
     <string name="viewer_info_album">Album</string>
     <string name="viewer_info_date">Data di scatto</string>
@@ -66,6 +67,11 @@
     <string name="setting_theme_color">Colore del tema</string>
     <string name="setting_theme_color_desc">Usato quando il colore dinamico è disattivato.</string>
     <string name="setting_theme_color_disabled">Disattiva il colore dinamico per scegliere un colore.</string>
+    <string name="setting_grid_size">Dimensione griglia</string>
+    <string name="setting_grid_size_desc">Dimensione delle anteprime foto nelle griglie.</string>
+    <string name="grid_size_small">Piccola</string>
+    <string name="grid_size_medium">Media</string>
+    <string name="grid_size_large">Grande</string>
     <string name="theme_custom">Personalizzato</string>
     <string name="theme_preset_lime">Lime</string>
     <string name="theme_preset_yellow">Giallo</string>

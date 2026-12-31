@@ -33,6 +33,7 @@
     <string name="viewer_load_error">この写真を開けませんでした</string>
     <string name="viewer_loading">写真を読み込み中</string>
     <string name="viewer_share_chooser">写真を共有</string>
+    <string name="viewer_open_with">アプリで開く</string>
     <string name="viewer_info_title">詳細</string>
     <string name="viewer_info_album">アルバム</string>
     <string name="viewer_info_date">撮影日</string>
@@ -65,6 +66,11 @@
     <string name="setting_theme_color">テーマ カラー</string>
     <string name="setting_theme_color_desc">ダイナミック カラーがオフのときに使用されます。</string>
     <string name="setting_theme_color_disabled">色を選ぶにはダイナミック カラーをオフにしてください。</string>
+    <string name="setting_grid_size">グリッド サイズ</string>
+    <string name="setting_grid_size_desc">グリッド内の写真タイルのサイズ。</string>
+    <string name="grid_size_small">小</string>
+    <string name="grid_size_medium">中</string>
+    <string name="grid_size_large">大</string>
     <string name="theme_custom">カスタム</string>
     <string name="theme_preset_lime">ライム</string>
     <string name="theme_preset_yellow">イエロー</string>

@@ -9,16 +9,18 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.remember
 import androidx.compose.ui.Modifier
 import com.materialapps.gallery.R
+import com.materialapps.gallery.data.GridSize
 import com.materialapps.gallery.data.ImageLoader
 import com.materialapps.gallery.data.MediaAccess
 import com.materialapps.gallery.ui.PhotosState
 import com.materialapps.gallery.ui.components.EmptyState
 import com.materialapps.gallery.ui.components.ErrorState
-import com.materialapps.gallery.ui.components.GalleryGridMinSize
 import com.materialapps.gallery.ui.components.GalleryGridSpacing
 import com.materialapps.gallery.ui.components.LoadingState
 import com.materialapps.gallery.ui.components.PermissionRequired
 import com.materialapps.gallery.ui.components.PhotoTile
+import com.materialapps.gallery.ui.components.gridMinCellFor
+import com.materialapps.gallery.ui.components.gridPinchToResize
 
 /**
  * Favorites destination: dispatches on media access and [photosState] to the permission
@@ -35,6 +37,8 @@ fun FavoritesScreen(
     onOpenSettings: () -> Unit,
     onRetry: () -> Unit,
     onPhotoClick: (Int) -> Unit,
+    gridSize: GridSize,
+    onGridSizeChange: (GridSize) -> Unit,
     modifier: Modifier = Modifier,
 ) {
     if (access == MediaAccess.DENIED) {
@@ -68,8 +72,13 @@ fun FavoritesScreen(
                     )
                 } else {
                     LazyVerticalGrid(
-                        columns = GridCells.Adaptive(minSize = GalleryGridMinSize),
-                        modifier = modifier.fillMaxSize(),
+                        columns = GridCells.Adaptive(minSize = gridMinCellFor(gridSize)),
+                        modifier = modifier
+                            .fillMaxSize()
+                            .gridPinchToResize { larger ->
+                                val next = if (larger) gridSize.larger() else gridSize.smaller()
+                                if (next != gridSize) onGridSizeChange(next)
+                            },
                         horizontalArrangement = Arrangement.spacedBy(GalleryGridSpacing),
                         verticalArrangement = Arrangement.spacedBy(GalleryGridSpacing),
                     ) {

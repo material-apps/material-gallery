@@ -28,17 +28,19 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import com.materialapps.gallery.R
+import com.materialapps.gallery.data.GridSize
 import com.materialapps.gallery.data.ImageLoader
 import com.materialapps.gallery.data.MediaAccess
 import com.materialapps.gallery.data.Photo
 import com.materialapps.gallery.data.photosInAlbum
 import com.materialapps.gallery.ui.PhotosState
 import com.materialapps.gallery.ui.components.ErrorState
-import com.materialapps.gallery.ui.components.GalleryGridMinSize
 import com.materialapps.gallery.ui.components.GalleryGridSpacing
 import com.materialapps.gallery.ui.components.LoadingState
 import com.materialapps.gallery.ui.components.PermissionRequired
 import com.materialapps.gallery.ui.components.PhotoTile
+import com.materialapps.gallery.ui.components.gridMinCellFor
+import com.materialapps.gallery.ui.components.gridPinchToResize
 
 /**
  * Album detail: a detail route with a back-arrow top app bar titled by the album name and a
@@ -57,6 +59,8 @@ fun AlbumDetailScreen(
     onRetry: () -> Unit,
     onPhotoClick: (Int) -> Unit,
     onBack: () -> Unit,
+    gridSize: GridSize,
+    onGridSizeChange: (GridSize) -> Unit,
     modifier: Modifier = Modifier,
 ) {
     val unknownName = stringResource(R.string.album_unknown_name)
@@ -98,6 +102,8 @@ fun AlbumDetailScreen(
             onOpenSettings = onOpenSettings,
             onRetry = onRetry,
             onPhotoClick = onPhotoClick,
+            gridSize = gridSize,
+            onGridSizeChange = onGridSizeChange,
             modifier = Modifier
                 .padding(innerPadding)
                 .fillMaxSize(),
@@ -121,6 +127,8 @@ internal fun AlbumDetailContent(
     onOpenSettings: () -> Unit,
     onRetry: () -> Unit,
     onPhotoClick: (Int) -> Unit,
+    gridSize: GridSize,
+    onGridSizeChange: (GridSize) -> Unit,
     modifier: Modifier = Modifier,
     showTitle: Boolean = false,
 ) {
@@ -156,6 +164,8 @@ internal fun AlbumDetailContent(
                     onOpenSettings = onOpenSettings,
                     onRetry = onRetry,
                     onPhotoClick = onPhotoClick,
+                    gridSize = gridSize,
+                    onGridSizeChange = onGridSizeChange,
                     modifier = Modifier.fillMaxSize(),
                 )
             }
@@ -170,6 +180,8 @@ internal fun AlbumDetailContent(
             onOpenSettings = onOpenSettings,
             onRetry = onRetry,
             onPhotoClick = onPhotoClick,
+            gridSize = gridSize,
+            onGridSizeChange = onGridSizeChange,
             modifier = modifier,
         )
     }
@@ -186,6 +198,8 @@ private fun AlbumDetailBody(
     onOpenSettings: () -> Unit,
     onRetry: () -> Unit,
     onPhotoClick: (Int) -> Unit,
+    gridSize: GridSize,
+    onGridSizeChange: (GridSize) -> Unit,
     modifier: Modifier = Modifier,
 ) {
     if (access == MediaAccess.DENIED) {
@@ -221,8 +235,11 @@ private fun AlbumDetailBody(
                 }
             } else {
                 LazyVerticalGrid(
-                    columns = GridCells.Adaptive(minSize = GalleryGridMinSize),
-                    modifier = modifier,
+                    columns = GridCells.Adaptive(minSize = gridMinCellFor(gridSize)),
+                    modifier = modifier.gridPinchToResize { larger ->
+                        val next = if (larger) gridSize.larger() else gridSize.smaller()
+                        if (next != gridSize) onGridSizeChange(next)
+                    },
                     horizontalArrangement = Arrangement.spacedBy(GalleryGridSpacing),
                     verticalArrangement = Arrangement.spacedBy(GalleryGridSpacing),
                 ) {

@@ -33,6 +33,7 @@
     <string name="viewer_load_error">यह फ़ोटो खोली नहीं जा सकी</string>
     <string name="viewer_loading">फ़ोटो लोड हो रही है</string>
     <string name="viewer_share_chooser">फ़ोटो साझा करें</string>
+    <string name="viewer_open_with">इसके साथ खोलें</string>
     <string name="viewer_info_title">जानकारी</string>
     <string name="viewer_info_album">एल्बम</string>
     <string name="viewer_info_date">खींचने की तारीख़</string>
@@ -66,6 +67,11 @@
     <string name="setting_theme_color">थीम रंग</string>
     <string name="setting_theme_color_desc">गतिशील रंग बंद होने पर उपयोग होता है।</string>
     <string name="setting_theme_color_disabled">रंग चुनने के लिए गतिशील रंग बंद करें।</string>
+    <string name="setting_grid_size">ग्रिड आकार</string>
+    <string name="setting_grid_size_desc">ग्रिड में फ़ोटो टाइल का आकार।</string>
+    <string name="grid_size_small">छोटा</string>
+    <string name="grid_size_medium">मध्यम</string>
+    <string name="grid_size_large">बड़ा</string>
     <string name="theme_custom">कस्टम</string>
     <string name="theme_preset_lime">नींबू</string>
     <string name="theme_preset_yellow">पीला</string>

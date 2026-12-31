@@ -27,6 +27,7 @@ import com.materialapps.gallery.AppLocale
 import com.materialapps.gallery.R
 import com.materialapps.gallery.data.AppSettings
 import com.materialapps.gallery.data.DarkMode
+import com.materialapps.gallery.data.GridSize
 import com.materialapps.gallery.ui.ExpandedContentMaxWidth
 import com.materialapps.gallery.ui.components.ChoiceSheet
 import com.materialapps.gallery.ui.components.SeedSwatch
@@ -46,10 +47,11 @@ private val ThemeColorSwatchSize = 24.dp
 
 private const val DialogDarkMode = "dark_mode"
 private const val DialogThemeColor = "theme_color"
+private const val DialogGridSize = "grid_size"
 private const val DialogLanguage = "language"
 
 /**
- * Settings screen: Appearance (dark mode, dynamic color, theme color),
+ * Settings screen: Appearance (dark mode, dynamic color, theme color, grid size),
  * Language (system + 20 locales), and the About entry. All settings live in the
  * single [AppSettings] state owned by the root and are persisted through [onSettingsChange].
  */
@@ -105,7 +107,7 @@ fun SettingsScreen(
                         },
                     )
                 }
-                SettingsCard(position = SettingsCardPosition.Bottom) {
+                SettingsCard(position = SettingsCardPosition.Middle) {
                     SettingsRow(
                         title = stringResource(R.string.setting_theme_color),
                         supporting = stringResource(
@@ -124,6 +126,14 @@ fun SettingsScreen(
                                 size = ThemeColorSwatchSize,
                             )
                         },
+                    )
+                }
+                SettingsCard(position = SettingsCardPosition.Bottom) {
+                    SettingsRow(
+                        title = stringResource(R.string.setting_grid_size),
+                        supporting = stringResource(R.string.setting_grid_size_desc),
+                        value = stringResource(gridSizeLabelRes(settings.gridSize)),
+                        onClick = { dialog = DialogGridSize },
                     )
                 }
             }
@@ -163,6 +173,17 @@ fun SettingsScreen(
             onDismiss = { dialog = null },
             onSelect = { mode ->
                 onSettingsChange(settings.copy(darkMode = mode))
+                dialog = null
+            },
+        )
+
+        DialogGridSize -> ChoiceSheet(
+            title = stringResource(R.string.setting_grid_size),
+            options = GridSize.entries.map { stringResource(gridSizeLabelRes(it)) to it },
+            selected = settings.gridSize,
+            onDismiss = { dialog = null },
+            onSelect = { size ->
+                onSettingsChange(settings.copy(gridSize = size))
                 dialog = null
             },
         )
@@ -207,6 +228,13 @@ private fun darkModeLabelRes(mode: DarkMode): Int = when (mode) {
     DarkMode.SYSTEM -> R.string.dark_system
     DarkMode.LIGHT -> R.string.dark_light
     DarkMode.DARK -> R.string.dark_dark
+}
+
+@StringRes
+private fun gridSizeLabelRes(size: GridSize): Int = when (size) {
+    GridSize.SMALL -> R.string.grid_size_small
+    GridSize.MEDIUM -> R.string.grid_size_medium
+    GridSize.LARGE -> R.string.grid_size_large
 }
 
 private data class LanguageOption(val tag: String, @StringRes val nameRes: Int)

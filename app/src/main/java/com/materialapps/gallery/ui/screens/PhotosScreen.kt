@@ -26,6 +26,7 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import com.materialapps.gallery.R
+import com.materialapps.gallery.data.GridSize
 import com.materialapps.gallery.data.ImageLoader
 import com.materialapps.gallery.data.MediaAccess
 import com.materialapps.gallery.data.Photo
@@ -34,11 +35,12 @@ import com.materialapps.gallery.ui.LargeFontScaleThreshold
 import com.materialapps.gallery.ui.PhotosState
 import com.materialapps.gallery.ui.components.EmptyState
 import com.materialapps.gallery.ui.components.ErrorState
-import com.materialapps.gallery.ui.components.GalleryGridMinSize
 import com.materialapps.gallery.ui.components.GalleryGridSpacing
 import com.materialapps.gallery.ui.components.LoadingState
 import com.materialapps.gallery.ui.components.PermissionRequired
 import com.materialapps.gallery.ui.components.PhotoTile
+import com.materialapps.gallery.ui.components.gridMinCellFor
+import com.materialapps.gallery.ui.components.gridPinchToResize
 import java.text.SimpleDateFormat
 import java.time.ZoneId
 import java.util.Calendar
@@ -59,6 +61,8 @@ fun PhotosScreen(
     onManageAccess: () -> Unit,
     onRetry: () -> Unit,
     onPhotoClick: (Int) -> Unit,
+    gridSize: GridSize,
+    onGridSizeChange: (GridSize) -> Unit,
     modifier: Modifier = Modifier,
 ) {
     if (access == MediaAccess.DENIED) {
@@ -111,6 +115,8 @@ fun PhotosScreen(
                     images = images,
                     onManageAccess = onManageAccess,
                     onPhotoClick = onPhotoClick,
+                    gridSize = gridSize,
+                    onGridSizeChange = onGridSizeChange,
                     modifier = modifier,
                 )
             }
@@ -125,6 +131,8 @@ private fun TimelineGrid(
     images: ImageLoader,
     onManageAccess: () -> Unit,
     onPhotoClick: (Int) -> Unit,
+    gridSize: GridSize,
+    onGridSizeChange: (GridSize) -> Unit,
     modifier: Modifier = Modifier,
 ) {
     val zone = ZoneId.systemDefault()
@@ -134,8 +142,13 @@ private fun TimelineGrid(
     }
 
     LazyVerticalGrid(
-        columns = GridCells.Adaptive(minSize = GalleryGridMinSize),
-        modifier = modifier.fillMaxSize(),
+        columns = GridCells.Adaptive(minSize = gridMinCellFor(gridSize)),
+        modifier = modifier
+            .fillMaxSize()
+            .gridPinchToResize { larger ->
+                val next = if (larger) gridSize.larger() else gridSize.smaller()
+                if (next != gridSize) onGridSizeChange(next)
+            },
         horizontalArrangement = Arrangement.spacedBy(GalleryGridSpacing),
         verticalArrangement = Arrangement.spacedBy(GalleryGridSpacing),
     ) {

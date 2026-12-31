@@ -17,6 +17,7 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import com.materialapps.gallery.R
+import com.materialapps.gallery.data.GridSize
 import com.materialapps.gallery.data.ImageLoader
 import com.materialapps.gallery.data.MediaAccess
 import com.materialapps.gallery.ui.PhotosState
@@ -48,6 +49,8 @@ fun AlbumsTwoPane(
     onPhotoClick: (albumId: String, index: Int) -> Unit,
     selectedAlbumId: String?,
     onSelectAlbum: (String?) -> Unit,
+    gridSize: GridSize,
+    onGridSizeChange: (GridSize) -> Unit,
     modifier: Modifier = Modifier,
 ) {
     val readyPhotos = (photosState as? PhotosState.Ready)?.photos
@@ -120,6 +123,8 @@ fun AlbumsTwoPane(
                     onOpenSettings = onOpenSettings,
                     onRetry = onRetry,
                     onPhotoClick = { index -> onPhotoClick(albumId, index) },
+                    gridSize = gridSize,
+                    onGridSizeChange = onGridSizeChange,
                     modifier = Modifier.fillMaxSize(),
                     showTitle = true,
                 )

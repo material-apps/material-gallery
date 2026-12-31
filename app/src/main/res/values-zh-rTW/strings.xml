@@ -33,6 +33,7 @@
     <string name="viewer_load_error">無法開啟這張相片</string>
     <string name="viewer_loading">正在載入相片</string>
     <string name="viewer_share_chooser">分享相片</string>
+    <string name="viewer_open_with">開啟方式</string>
     <string name="viewer_info_title">詳細資料</string>
     <string name="viewer_info_album">相簿</string>
     <string name="viewer_info_date">拍攝日期</string>
@@ -65,6 +66,11 @@
     <string name="setting_theme_color">主題色彩</string>
     <string name="setting_theme_color_desc">關閉動態配色時使用。</string>
     <string name="setting_theme_color_disabled">關閉動態配色以選擇色彩。</string>
+    <string name="setting_grid_size">格線大小</string>
+    <string name="setting_grid_size_desc">格線中相片圖磚的大小。</string>
+    <string name="grid_size_small">小</string>
+    <string name="grid_size_medium">中</string>
+    <string name="grid_size_large">大</string>
     <string name="theme_custom">自訂</string>
     <string name="theme_preset_lime">萊姆</string>
     <string name="theme_preset_yellow">黃色</string>

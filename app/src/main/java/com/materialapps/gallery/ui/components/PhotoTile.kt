@@ -25,17 +25,20 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import com.materialapps.gallery.R
+import com.materialapps.gallery.data.GridSize
 import com.materialapps.gallery.data.ImageLoader
 import com.materialapps.gallery.data.Photo
 
 /**
- * Layout metric: minimum width of a photo grid cell. Adaptive photo grids size their columns
- * from this so tiles stay square and readable at any window width. Not an M3 theme token;
- * recorded in docs/style-notes.md.
+ * Layout metric: minimum width of a photo grid cell for the chosen [GridSize] (SMALL 80dp,
+ * MEDIUM 108dp, LARGE 140dp). Adaptive photo grids size their columns from this so tiles
+ * stay square and readable at any window width. Not an M3 theme token; recorded in
+ * docs/style-notes.md.
  */
-val GalleryGridMinSize = 108.dp
+fun gridMinCellFor(size: GridSize): Dp = size.minCellDp.dp
 
 /**
  * Layout metric: gap between photo grid cells and rows. Not an M3 theme token; recorded in

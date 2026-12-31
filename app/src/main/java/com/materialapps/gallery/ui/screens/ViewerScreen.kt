@@ -22,6 +22,7 @@ import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.ModalBottomSheet
+import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
 import androidx.compose.material3.TopAppBar
@@ -74,6 +75,7 @@ fun ViewerScreen(
     val context = LocalContext.current
     var zoomed by remember { mutableStateOf(false) }
     var showInfo by rememberSaveable { mutableStateOf(false) }
+    var chromeVisible by rememberSaveable { mutableStateOf(true) }
 
     if (photos.isEmpty()) {
         Scaffold(
@@ -125,7 +127,10 @@ fun ViewerScreen(
         pageCount = { photos.size },
     )
     val currentPhoto = photos.getOrNull(pagerState.currentPage)
-    LaunchedEffect(currentPhoto?.id) { zoomed = false }
+    LaunchedEffect(currentPhoto?.id) {
+        zoomed = false
+        chromeVisible = true
+    }
 
     val locale = LocalConfiguration.current.locales[0]
     val titleLabel = if (currentPhoto == null || currentPhoto.dateMillis <= 0L) {
@@ -141,51 +146,53 @@ fun ViewerScreen(
         modifier = modifier,
         containerColor = MaterialTheme.colorScheme.surface,
         topBar = {
-            TopAppBar(
-                title = {
-                    Text(
-                        text = titleLabel,
-                        maxLines = 1,
-                        overflow = TextOverflow.Ellipsis,
-                    )
-                },
-                navigationIcon = { BackIconButton(onBack) },
-                actions = {
-                    if (currentPhoto != null) {
-                        val isFavorite = currentPhoto.id in favoriteIds
-                        IconButton(onClick = { onToggleFavorite(currentPhoto.id) }) {
-                            Icon(
-                                painter = painterResource(
-                                    if (isFavorite) {
-                                        R.drawable.ic_favorite_filled
-                                    } else {
-                                        R.drawable.ic_favorite
-                                    },
-                                ),
-                                contentDescription = stringResource(
-                                    if (isFavorite) {
-                                        R.string.viewer_action_unfavorite
-                                    } else {
-                                        R.string.viewer_action_favorite
-                                    },
-                                ),
-                            )
+            if (chromeVisible) {
+                TopAppBar(
+                    title = {
+                        Text(
+                            text = titleLabel,
+                            maxLines = 1,
+                            overflow = TextOverflow.Ellipsis,
+                        )
+                    },
+                    navigationIcon = { BackIconButton(onBack) },
+                    actions = {
+                        if (currentPhoto != null) {
+                            val isFavorite = currentPhoto.id in favoriteIds
+                            IconButton(onClick = { onToggleFavorite(currentPhoto.id) }) {
+                                Icon(
+                                    painter = painterResource(
+                                        if (isFavorite) {
+                                            R.drawable.ic_favorite_filled
+                                        } else {
+                                            R.drawable.ic_favorite
+                                        },
+                                    ),
+                                    contentDescription = stringResource(
+                                        if (isFavorite) {
+                                            R.string.viewer_action_unfavorite
+                                        } else {
+                                            R.string.viewer_action_favorite
+                                        },
+                                    ),
+                                )
+                            }
+                            IconButton(onClick = { showInfo = true }) {
+                                Icon(
+                                    painter = painterResource(R.drawable.ic_info),
+                                    contentDescription = stringResource(R.string.viewer_action_info),
+                                )
+                            }
+                            IconButton(onClick = { sharePhoto(context, currentPhoto) }) {
+                                Icon(
+                                    painter = painterResource(R.drawable.ic_share),
+                                    contentDescription = stringResource(R.string.viewer_action_share),
+                                )
+                            }
                         }
-                        IconButton(onClick = { showInfo = true }) {
-                            Icon(
-                                painter = painterResource(R.drawable.ic_info),
-                                contentDescription = stringResource(R.string.viewer_action_info),
-                            )
-                        }
-                        IconButton(onClick = { sharePhoto(context, currentPhoto) }) {
-                            Icon(
-                                painter = painterResource(R.drawable.ic_share),
-                                contentDescription = stringResource(R.string.viewer_action_share),
-                            )
-                        }
-                    }
-                },
-            )
+                    },
+                )
+            }
         },
     ) { inner ->
         HorizontalPager(
@@ -202,6 +209,7 @@ fun ViewerScreen(
                 images = images,
                 modifier = Modifier.fillMaxSize(),
                 onZoomedChange = { zoomed = it },
+                onSingleTap = { chromeVisible = !chromeVisible },
             )
         }
     }
@@ -230,6 +238,20 @@ private fun sharePhoto(context: Context, photo: Photo) {
     val chooser = Intent.createChooser(
         send,
         context.getString(R.string.viewer_share_chooser),
+    ).apply {
+        addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION)
+    }
+    runCatching { context.startActivity(chooser) }
+}
+
+private fun openWith(context: Context, photo: Photo) {
+    val view = Intent(Intent.ACTION_VIEW).apply {
+        setDataAndType(Uri.parse(photo.uri), photo.mimeType.ifBlank { "image/*" })
+        addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION)
+    }
+    val chooser = Intent.createChooser(
+        view,
+        context.getString(R.string.viewer_open_with),
     ).apply {
         addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION)
     }
@@ -297,6 +319,16 @@ private fun PhotoInfoSheet(
                 label = stringResource(R.string.viewer_info_type),
                 value = photo.mimeType.ifBlank { "-" },
             )
+            Spacer(Modifier.height(16.dp))
+            OutlinedButton(
+                onClick = {
+                    openWith(context, photo)
+                    onDismiss()
+                },
+                modifier = Modifier.fillMaxWidth(),
+            ) {
+                Text(text = stringResource(R.string.viewer_open_with))
+            }
         }
     }
 }

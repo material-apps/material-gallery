@@ -33,6 +33,7 @@
     <string name="viewer_load_error">تعذر فتح هذه الصورة</string>
     <string name="viewer_loading">جارٍ تحميل الصورة</string>
     <string name="viewer_share_chooser">مشاركة الصورة</string>
+    <string name="viewer_open_with">فتح باستخدام</string>
     <string name="viewer_info_title">التفاصيل</string>
     <string name="viewer_info_album">الألبوم</string>
     <string name="viewer_info_date">تاريخ الالتقاط</string>
@@ -70,6 +71,11 @@
     <string name="setting_theme_color">لون الثيم</string>
     <string name="setting_theme_color_desc">يُستخدم عند إيقاف الألوان الديناميكية.</string>
     <string name="setting_theme_color_disabled">أوقف الألوان الديناميكية لاختيار لون.</string>
+    <string name="setting_grid_size">حجم الشبكة</string>
+    <string name="setting_grid_size_desc">حجم مربعات الصور في الشبكات.</string>
+    <string name="grid_size_small">صغير</string>
+    <string name="grid_size_medium">متوسط</string>
+    <string name="grid_size_large">كبير</string>
     <string name="theme_custom">مخصص</string>
     <string name="theme_preset_lime">ليموني</string>
     <string name="theme_preset_yellow">أصفر</string>
